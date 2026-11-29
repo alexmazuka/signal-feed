@@ -41369,7 +41369,8 @@
   "date": "2026-11-29",
   "source": "medium:ai-agents",
   "url": "https://medium.com/@veritaschain/the-container-was-rebuilt-on-schedule-its-traces-went-with-it-dcaa69158dce",
-  "minutes": 10
+  "minutes": 10,
+  "slug": "vzlom-cherez-sobstvennyi-mcp-server-mittwald-kakye-sledy-pro"
  },
  {
   "rubric": "Toolbox",
@@ -41443,7 +41444,8 @@
   "date": "2026-11-29",
   "source": "medium:llm",
   "url": "https://medium.com/techflows/the-kernel-i-never-timed-cost-10ms-a-token-05565cbd75fb",
-  "minutes": 8
+  "minutes": 8,
+  "slug": "iadro-kotoroe-ia-ne-zameryl-stoylo-10-ms-na-token-kak-profyl"
  },
  {
   "rubric": "Research Digest",
@@ -41519,7 +41521,8 @@
   "date": "2026-11-29",
   "source": "medium:llm",
   "url": "https://rizumita.medium.com/zero-weight-edit-exact-arithmetic-inside-a-local-llm-why-width-expansion-broke-bit-identity-and-a-36f5043b0970",
-  "minutes": 6
+  "minutes": 6,
+  "slug": "tochnaia-aryfmetyka-vnutry-lokalnoi-llm-bez-pravky-vesov-poc"
  },
  {
   "rubric": "Research Digest",
@@ -41595,7 +41598,8 @@
   "date": "2026-11-29",
   "source": "medium:llm",
   "url": "https://medium.com/@nuthalapativarun/shopifys-product-search-now-writes-product-ids-a-2-6b-model-spells-each-one-in-three-tokens-8be76cb80f44",
-  "minutes": 11
+  "minutes": 11,
+  "slug": "shopify-sid-llm-model-na-2-6-mlrd-parametrov-yshchet-tovary"
  },
  {
   "rubric": "AI Signals",
@@ -41669,7 +41673,8 @@
   "date": "2026-11-29",
   "source": "medium:ai-agents",
   "url": "https://medium.com/@evagian/how-far-can-a-company-of-agents-reach-12-days-961-pull-requests-what-broke-1bd31d01d333",
-  "minutes": 8
+  "minutes": 8,
+  "slug": "12-dnei-961-pull-request-y-kompanyia-ahentov-chto-slomalos-y"
  },
  {
   "rubric": "Toolbox",
@@ -41743,7 +41748,8 @@
   "date": "2026-11-29",
   "source": "medium:ai-agents",
   "url": "https://mykolamatsiakh.medium.com/i-built-a-hubspot-salesforce-migration-in-boomi-by-talking-to-an-ai-agent-778b980782a7",
-  "minutes": 10
+  "minutes": 10,
+  "slug": "myhratsyia-hubspot-salesforce-v-boomi-cherez-dyaloh-s-yy-ahe"
  },
  {
   "rubric": "AI Signals",
@@ -41817,7 +41823,8 @@
   "date": "2026-11-29",
   "source": "medium:ai-agents",
   "url": "https://medium.com/@dafne.m.gutierrez.h/the-first-agentic-black-friday-two-doors-one-new-shelf-daa625115740",
-  "minutes": 6
+  "minutes": 6,
+  "slug": "pervaia-ahentnaia-chernaia-piatnytsa-shopify-otkryl-dvery-yy"
  },
  {
   "rubric": "Policy Radar",
@@ -41891,7 +41898,8 @@
   "date": "2026-11-29",
   "source": "источник Signal Feed",
   "url": "https://medium.com/@kdjayakody/who-answers-when-an-ai-agent-runs-the-business-a7f9108a2b7c",
-  "minutes": 7
+  "minutes": 7,
+  "slug": "delaver-otdaet-kompanyiu-yy-ahentu-kenyia-trebuet-podpys-che"
  },
  {
   "rubric": "Toolbox",
@@ -41967,7 +41975,8 @@
   "date": "2026-11-29",
   "source": "medium:ai-agents",
   "url": "https://medium.com/@daniel.mbarushi/what-actually-makes-an-ai-agent-production-ready-8c779a36de76",
-  "minutes": 8
+  "minutes": 8,
+  "slug": "piat-ynzhenernykh-reshenyi-kotorye-prevrashchaiut-yy-ahenta"
  },
  {
   "rubric": "Toolbox",
@@ -42043,7 +42052,8 @@
   "date": "2026-11-29",
   "source": "medium:ai-agents",
   "url": "https://medium.com/@shamar.morrison2000/before-you-ship-an-llm-feature-write-the-test-list-162041c03489",
-  "minutes": 5
+  "minutes": 5,
+  "slug": "spysok-testov-dlia-llm-funktsyy-pochemu-korotkyi-nabor-pryme"
  },
  {
   "rubric": "Toolbox",
@@ -42117,7 +42127,8 @@
   "date": "2026-11-29",
   "source": "medium:automation",
   "url": "https://medium.com/@sharmin18april/how-to-scope-ai-automation-workflows-for-clients-without-overpromising-4-quadrant-roi-framework-6814bbb500d3",
-  "minutes": 5
+  "minutes": 5,
+  "slug": "kak-otsenyvat-avtomatyzatsyiu-na-yy-dlia-klyenta-y-ne-naobes"
  },
  {
   "rubric": "Toolbox",
@@ -42191,7 +42202,8 @@
   "date": "2026-11-29",
   "source": "источник Signal Feed",
   "url": "https://medium.com/@8769063451sanecha/complete-ai-workflow-for-coding-in-2026-f5770b39a62b",
-  "minutes": 7
+  "minutes": 7,
+  "slug": "ai-kodynh-bez-dublei-shest-shahov-ot-ynstruktsyi-k-avtomatyc"
  },
  {
   "rubric": "Research Digest",
@@ -42267,7 +42279,8 @@
   "date": "2026-11-29",
   "source": "источник Signal Feed",
   "url": "https://medium.com/@tl77/junior-developers-are-the-canary-88cb352ffb7b",
-  "minutes": 12
+  "minutes": 12,
+  "slug": "kanareiky-rynka-truda-pochemu-yy-suzhaet-vkhod-v-professyiu"
  },
  {
   "rubric": "Research Digest",
@@ -42341,7 +42354,8 @@
   "date": "2026-11-29",
   "source": "medium:ai-agents",
   "url": "https://medium.com/@ghinayantes2006/ai-di-ruang-belajar-joki-tugas-atau-tutor-pribadi-1f1389022e7b",
-  "minutes": 4
+  "minutes": 4,
+  "slug": "yy-v-uchebe-pomoshchnyk-reshala-yly-personalnyi-tiutor-vse-r"
  },
  {
   "rubric": "Policy Radar",
@@ -42415,7 +42429,8 @@
   "date": "2026-11-29",
   "source": "источник Signal Feed",
   "url": "https://detector.media/infospace/article/254318/2026-11-27-rol-shtuchnogo-intelektu-v-obrobtsi-y-arkhivuvanni-materialiv-pro-viynu/",
-  "minutes": 4
+  "minutes": 4,
+  "slug": "shi-y-arkhyv-voiny-vosem-vyzovov-dlia-tsyfrovoho-dokazyvanyi"
  },
  {
   "rubric": "Время и фокус",
@@ -42489,7 +42504,8 @@
   "date": "2026-11-29",
   "source": "источник Signal Feed",
   "url": "https://medium.com/@agmirkan/why-your-calendar-is-full-but-your-important-goals-are-still-waiting-d5bcc9b89581",
-  "minutes": 6
+  "minutes": 6,
+  "slug": "polnyi-kalendar-y-pustye-tsely-kak-kalendarnaia-sdelka-vozvr"
  },
  {
   "rubric": "Время и фокус",
@@ -42561,7 +42577,8 @@
   "date": "2026-11-29",
   "source": "источник Signal Feed",
   "url": "https://medium.com/@support_36743/your-manager-just-gave-you-a-fourth-top-priority-now-what-53371418683e",
-  "minutes": 5
+  "minutes": 5,
+  "slug": "chetvertyi-hlavnyi-pryorytet-ot-rukovodytelia-kak-ne-hovoryt"
  },
  {
   "rubric": "Время и фокус",
@@ -42635,7 +42652,8 @@
   "date": "2026-11-29",
   "source": "источник Signal Feed",
   "url": "https://medium.com/@santosh_khute/why-saying-no-is-the-fastest-way-to-grow-your-business-34851303eae9",
-  "minutes": 6
+  "minutes": 6,
+  "slug": "zaniatost-bez-rosta-pochemu-umenye-hovoryt-net-uskoriaet-byz"
  },
  {
   "rubric": "Время и фокус",
@@ -42709,7 +42727,8 @@
   "date": "2026-11-29",
   "source": "источник Signal Feed",
   "url": "https://medium.com/write-a-catalyst/the-one-habit-that-quietly-improved-my-focus-mood-and-money-2f255bbdaccc",
-  "minutes": 5
+  "minutes": 5,
+  "slug": "telefon-za-dveriu-spalny-kak-odna-smena-pryvychky-povlyiala"
  },
  {
   "rubric": "Письмо",
@@ -42783,7 +42802,8 @@
   "date": "2026-11-29",
   "source": "источник Signal Feed",
   "url": "https://medium.com/@ayase_88640/the-first-reply-to-a-complaint-should-name-the-fix-not-your-feelings-0bea196ace19",
-  "minutes": 5
+  "minutes": 5,
+  "slug": "pervyi-otvet-na-zhalobu-nazovyte-yspravlenye-y-srok-a-ne-svo"
  },
  {
   "rubric": "Письмо",
@@ -42859,6 +42879,7 @@
   "date": "2026-11-29",
   "source": "источник Signal Feed",
   "url": "https://romanpikalenko.medium.com/20-lessons-from-writing-publishing-my-first-book-54aa5ee0b84f",
-  "minutes": 14
+  "minutes": 14,
+  "slug": "pervaia-knyha-za-odno-leto-20-urokov-avtora-o-srokakh-biudzh"
  }
 ]
