@@ -42956,7 +42956,8 @@
   "date": "2026-11-30",
   "source": "medium:llm",
   "url": "https://levelup.gitconnected.com/inside-the-loop-that-turns-a-language-model-into-an-agent-5311a71373e2",
-  "minutes": 22
+  "minutes": 22,
+  "slug": "ahent-eto-tsykl-vokruh-modely-kak-ustroeny-ynstrumenty-pamia"
  },
  {
   "rubric": "Toolbox",
@@ -43030,7 +43031,8 @@
   "date": "2026-11-30",
   "source": "medium:ai-agents",
   "url": "https://bysoyeb.medium.com/give-your-coding-agent-a-definition-of-done-it-can-check-20544dc985e2",
-  "minutes": 5
+  "minutes": 5,
+  "slug": "opredelenye-hotovo-kotoroe-ahent-mozhet-proveryt-sam-bryf-s"
  },
  {
   "rubric": "Toolbox",
@@ -43104,7 +43106,8 @@
   "date": "2026-11-30",
   "source": "src:habr.com",
   "url": "https://habr.com/ru/companies/bothub/articles/1113750/",
-  "minutes": 9
+  "minutes": 9,
+  "slug": "mcp-servery-v-claude-code-codex-y-opencode-kak-podkliuchaiut"
  },
  {
   "rubric": "Research Digest",
@@ -43178,7 +43181,8 @@
   "date": "2026-11-30",
   "source": "medium:llm",
   "url": "https://medium.com/@jzhou3083/from-token-to-logits-how-a-transformer-runs-at-inference-time-732dd4dd5722",
-  "minutes": 11
+  "minutes": 11,
+  "slug": "put-tokena-do-lohytov-kak-dekodernyi-transformer-rabotaet-na"
  },
  {
   "rubric": "AI Signals",
@@ -43252,7 +43256,8 @@
   "date": "2026-11-30",
   "source": "источник Signal Feed",
   "url": "https://medium.com/@subham11/your-rag-assistant-works-in-english-your-german-office-says-its-useless-e8b85565347a",
-  "minutes": 5
+  "minutes": 5,
+  "slug": "effekt-iazykovoho-prytiazhenyia-pochemu-mnohoiazychnyi-rag-a"
  },
  {
   "rubric": "AI Signals",
@@ -43326,7 +43331,8 @@
   "date": "2026-11-30",
   "source": "medium:llm",
   "url": "https://medium.com/@dhanyaaleena/memory-beat-fine-tuning-how-i-taught-a-support-bot-to-learn-from-its-mistakes-9defe8d52f70",
-  "minutes": 8
+  "minutes": 8,
+  "slug": "pamiat-vmesto-doobuchenyia-kak-podderzhka-na-claude-haiku-uc"
  },
  {
   "rubric": "Research Digest",
@@ -43402,7 +43408,8 @@
   "date": "2026-11-30",
   "source": "medium:llm",
   "url": "https://medium.com/commbank-technology/teaching-small-models-to-make-sharp-decisions-5126f8c9bda2",
-  "minutes": 12
+  "minutes": 12,
+  "slug": "malye-modely-dlia-uzkykh-reshenyi-v-banke-doobuchenye-kalybr"
  },
  {
   "rubric": "Research Digest",
@@ -43478,7 +43485,8 @@
   "date": "2026-11-30",
   "source": "medium:llm",
   "url": "https://pub.towardsai.net/llm-evaluation-107-model-evals-how-to-choose-the-right-brain-for-your-ai-app-228d8d301d1e",
-  "minutes": 21
+  "minutes": 21,
+  "slug": "otsenka-modelei-pered-vyborom-zachem-nuzhny-benchmarky-sobst"
  },
  {
   "rubric": "Research Digest",
@@ -43552,7 +43560,8 @@
   "date": "2026-11-30",
   "source": "medium:llm",
   "url": "https://medium.com/@vishnutalwar02/can-you-make-gpt-2-forget-a-secret-by-switching-off-100-neurons-14aa009f55c2",
-  "minutes": 8
+  "minutes": 8,
+  "slug": "sekret-v-sotne-neironov-kak-steret-zapomnennyi-parol-yz-gpt"
  },
  {
   "rubric": "AI Signals",
@@ -43626,7 +43635,8 @@
   "date": "2026-11-30",
   "source": "источник Signal Feed",
   "url": "https://habr.com/ru/companies/beeline_tech/articles/1113160/",
-  "minutes": 5
+  "minutes": 5,
+  "slug": "yy-v-soc-chto-otdat-modely-chto-ostavyt-kodu-a-chto-reshaet"
  },
  {
   "rubric": "AI Signals",
@@ -43700,7 +43710,8 @@
   "date": "2026-11-30",
   "source": "источник Signal Feed",
   "url": "https://medium.com/hard-part-first/you-dont-need-900-ai-pilots-to-have-an-ai-chaos-problem-ad6e0a59d77c",
-  "minutes": 4
+  "minutes": 4,
+  "slug": "khaos-vmesto-pylotov-pochemu-malomu-byznesu-nuzhen-vladelets"
  },
  {
   "rubric": "AI Signals",
@@ -43774,7 +43785,8 @@
   "date": "2026-11-30",
   "source": "medium:ai-agents",
   "url": "https://medium.com/@alex.hamer_87127/were-writing-more-code-than-ever-but-where-s-the-value-ebc0f3af739e",
-  "minutes": 6
+  "minutes": 6,
+  "slug": "25-raz-bolshe-koda-no-lysh-v-1-3-raza-bolshe-relyzov-kuda-uk"
  },
  {
   "rubric": "Время и фокус",
@@ -43852,7 +43864,8 @@
   "date": "2026-11-30",
   "source": "источник Signal Feed",
   "url": "https://medium.com/javarevisited/my-senior-engineer-quit-we-had-his-code-his-documentation-and-ai-we-still-couldnt-replace-him-363509536a11",
-  "minutes": 8
+  "minutes": 8,
+  "slug": "kod-dokumentatsyia-y-yy-ne-zamenyly-ushedsheho-senora-kak-te"
  },
  {
   "rubric": "Research Digest",
@@ -43926,7 +43939,8 @@
   "date": "2026-11-30",
   "source": "источник Signal Feed",
   "url": "https://madhukonda.medium.com/the-ai-productivity-paradox-working-faster-but-are-we-living-better-ee6c61d84009",
-  "minutes": 7
+  "minutes": 7,
+  "slug": "paradoks-produktyvnosty-yy-my-rabotaem-bystree-no-zhyvem-ly"
  },
  {
   "rubric": "AI Signals",
@@ -44000,7 +44014,8 @@
   "date": "2026-11-30",
   "source": "источник Signal Feed",
   "url": "https://medium.com/@justhamade/ai-got-cheaper-your-bill-is-exploding-ai-tokenomics-2026-64028f9690bc",
-  "minutes": 33
+  "minutes": 33,
+  "slug": "tokeny-podeshevely-v-1000-raz-a-scheta-rastut-kak-ahenty-sed"
  },
  {
   "rubric": "Toolbox",
@@ -44074,7 +44089,8 @@
   "date": "2026-11-30",
   "source": "medium:automation",
   "url": "https://medium.com/@voidlog/i-wanted-muse-to-read-timetree-building-the-sync-myself-when-no-connector-existed-d8848670b336",
-  "minutes": 4
+  "minutes": 4,
+  "slug": "svoi-synk-timetree-google-calendar-tolko-nuzhnye-sobytyia-po"
  },
  {
   "rubric": "Время и фокус",
@@ -44148,7 +44164,8 @@
   "date": "2026-11-30",
   "source": "источник Signal Feed",
   "url": "https://coruxlearning.medium.com/why-your-brain-ignores-half-the-room-and-how-to-use-it-to-learn-17841f116419",
-  "minutes": 6
+  "minutes": 6,
+  "slug": "fyltr-a-ne-volia-kak-yzbyratelnoe-vnymanye-priachet-ot-nas-o"
  },
  {
   "rubric": "AI Signals",
@@ -44224,7 +44241,8 @@
   "date": "2026-11-30",
   "source": "источник Signal Feed",
   "url": "https://medium.com/@p206s16cc/the-ultimate-value-of-ai-is-to-give-humanity-its-time-back-694087f01479",
-  "minutes": 10
+  "minutes": 10,
+  "slug": "ekonomyka-suverenyteta-nad-vremenem-chto-esly-yy-nuzhno-yzme"
  },
  {
   "rubric": "Policy Radar",
@@ -44296,7 +44314,8 @@
   "date": "2026-11-30",
   "source": "src:habr.com",
   "url": "https://habr.com/ru/articles/1113786/",
-  "minutes": 7
+  "minutes": 7,
+  "slug": "kohda-npc-pochty-neotlychymy-ot-liudei-pochemu-moralnaia-otv"
  },
  {
   "rubric": "Toolbox",
@@ -44370,7 +44389,8 @@
   "date": "2026-11-30",
   "source": "src:habr.com",
   "url": "https://habr.com/ru/articles/1113642/",
-  "minutes": 6
+  "minutes": 6,
+  "slug": "produkt-rastet-a-naemnykh-sotrudnykov-net-kak-ai-ubyraet-vak"
  },
  {
   "rubric": "AI Signals",
@@ -44444,6 +44464,7 @@
   "date": "2026-11-30",
   "source": "источник Signal Feed",
   "url": "https://medium.com/@fetobalopez/um-time-de-agentes-in%C3%BAteis-80e2e3749fda",
-  "minutes": 4
+  "minutes": 4,
+  "slug": "komanda-avtonomnykh-yy-ahentov-v-openbot-yzolyrovannaia-vm-d"
  }
 ]
