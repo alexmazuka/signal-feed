@@ -44539,7 +44539,8 @@
   "date": "2026-12-01",
   "source": "источник Signal Feed",
   "url": "https://partha-bhattacharya.medium.com/the-truth-about-ai-safety-testing-wont-contain-your-model-3fa943547c15",
-  "minutes": 4
+  "minutes": 4,
+  "slug": "testy-ne-uderzhat-model-try-realnykh-vzloma-2026-hoda-y-poch"
  },
  {
   "rubric": "AI Signals",
@@ -44615,7 +44616,8 @@
   "date": "2026-12-01",
   "source": "источник Signal Feed",
   "url": "https://pub.towardsai.net/openais-ai-watchdog-missed-0-2-of-attacks-when-researchers-tried-harder-it-missed-23-eb3b18df3778",
-  "minutes": 8
+  "minutes": 8,
+  "slug": "yy-nadzyratel-propuskal-0-2-atak-a-pry-sereznoi-atake-23-kak"
  },
  {
   "rubric": "AI Signals",
@@ -44687,7 +44689,8 @@
   "date": "2026-12-01",
   "source": "источник Signal Feed",
   "url": "https://farsideresearch.medium.com/your-ai-agent-cant-do-work-nobody-wrote-down-9ec02556b2c2",
-  "minutes": 4
+  "minutes": 4,
+  "slug": "bah-v-obviazke-a-ne-slabaia-model-kak-poteria-trebovanyi-pry"
  },
  {
   "rubric": "Toolbox",
@@ -44761,7 +44764,8 @@
   "date": "2026-12-01",
   "source": "medium:automation",
   "url": "https://allan-fenelon.medium.com/one-prompt-to-replace-n8n-how-claude-code-migrated-my-130-node-workflow-to-python-3082db4b82a2",
-  "minutes": 7
+  "minutes": 7,
+  "slug": "odyn-prompt-y-try-kontrolnye-tochky-kak-claude-code-perenes"
  },
  {
   "rubric": "Toolbox",
@@ -44837,7 +44841,8 @@
   "date": "2026-12-01",
   "source": "источник Signal Feed",
   "url": "https://syntheticbrew.medium.com/how-ai-agent-integration-fits-into-an-existing-application-5b35f2a02057",
-  "minutes": 9
+  "minutes": 9,
+  "slug": "ahent-vnutry-hotovoho-produkta-ydentychnost-kontrakt-otvetov"
  },
  {
   "rubric": "Письмо",
@@ -44911,7 +44916,8 @@
   "date": "2026-12-01",
   "source": "источник Signal Feed",
   "url": "https://detector.media/infospace/article/254356/2026-11-29-khto-stoit-za-promovamy-prezydentiv-abo-tonkoshchi-fakhu-spichrayteriv/",
-  "minutes": 13
+  "minutes": 13,
+  "slug": "rezervnyi-mozh-polytyka-kak-spychraitery-pyshut-rechy-prezyd"
  },
  {
   "rubric": "AI Signals",
@@ -44985,7 +44991,8 @@
   "date": "2026-12-01",
   "source": "источник Signal Feed",
   "url": "https://josephusbajo.medium.com/the-new-rate-card-how-ai-is-repricing-filipino-online-work-and-what-freelancers-in-cebu-should-ce3587bf4eb2",
-  "minutes": 7
+  "minutes": 7,
+  "slug": "szhatye-tsennosty-zadach-kak-yy-pereotsenyvaet-trud-fylyppyn"
  },
  {
   "rubric": "AI Signals",
@@ -45055,6 +45062,7 @@
   "date": "2026-12-01",
   "source": "discover: ссылаются 2 источников",
   "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
-  "minutes": 3
+  "minutes": 3,
+  "slug": "khotts-yy-uzhe-pyshet-kod-y-gpu-iadra-luchshe-menia-y-eto-me"
  }
 ]
