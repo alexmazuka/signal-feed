@@ -45137,7 +45137,8 @@
   "date": "2026-12-02",
   "source": "medium:llm",
   "url": "https://medium.com/@manulovesu22/should-you-fine-tune-the-model-or-give-it-the-desk-log-a2388b266b81",
-  "minutes": 5
+  "minutes": 5,
+  "slug": "doobuchenye-yly-zhurnal-dezhurstv-kohda-meniat-model-a-kohda"
  },
  {
   "rubric": "Research Digest",
@@ -45215,7 +45216,8 @@
   "date": "2026-12-02",
   "source": "medium:llm",
   "url": "https://medium.com/@syed_ali/most-llm-leaderboard-gaps-are-smaller-than-the-error-bars-how-to-check-yours-5915d4e7af45",
-  "minutes": 15
+  "minutes": 15,
+  "slug": "razryv-v-1-2-punkta-na-lyderborde-llm-eto-shum-kak-proveryt"
  },
  {
   "rubric": "AI Signals",
@@ -45289,7 +45291,8 @@
   "date": "2026-12-02",
   "source": "medium:ai-agents",
   "url": "https://medium.com/@randhir.jassal/users-were-abandoning-our-ai-copilot-at-p95-4-2s-a61c0da707e1",
-  "minutes": 14
+  "minutes": 14,
+  "slug": "kak-uskoryt-yy-ahenta-s-4-2-do-1-8-sekundy-strymynh-parallel"
  },
  {
   "rubric": "Policy Radar",
@@ -45363,7 +45366,8 @@
   "date": "2026-12-02",
   "source": "medium:ai-agents",
   "url": "https://medium.com/@boris.krumrey/governed-autonomy-part-2-from-principle-to-method-ab7fdfebc1d8",
-  "minutes": 8
+  "minutes": 8,
+  "slug": "upravliaemaia-avtonomyia-yy-try-otsenky-shest-urovnei-y-prav"
  },
  {
   "rubric": "AI Signals",
@@ -45439,7 +45443,8 @@
   "date": "2026-12-02",
   "source": "medium:ai-agents",
   "url": "https://medium.com/@stemitope370/a-software-factory-that-improves-itself-8a295ed3bec8",
-  "minutes": 9
+  "minutes": 9,
+  "slug": "prohrammnaia-fabryka-na-ahentakh-kontrakty-nezavysymye-prove"
  },
  {
   "rubric": "Research Digest",
@@ -45511,7 +45516,8 @@
   "date": "2026-12-02",
   "source": "src:habr.com",
   "url": "https://habr.com/ru/companies/postgrespro/articles/1114154/",
-  "minutes": 6
+  "minutes": 6,
+  "slug": "roi-ahentov-na-deshevoi-modely-sas-0-83-protyv-0-49-u-odynoc"
  },
  {
   "rubric": "Toolbox",
@@ -45585,7 +45591,8 @@
   "date": "2026-12-02",
   "source": "источник Signal Feed",
   "url": "https://medium.com/@sanookai55/write-for-the-voice-not-the-page-4f9137da5835",
-  "minutes": 4
+  "minutes": 4,
+  "slug": "pyshyte-dlia-ukha-a-ne-dlia-hlaza-sem-pravyl-stsenaryia-dlia"
  },
  {
   "rubric": "Research Digest",
@@ -45661,7 +45668,8 @@
   "date": "2026-12-02",
   "source": "src:huggingface.co",
   "url": "https://huggingface.co/blog/nvidia/autofa",
-  "minutes": 11
+  "minutes": 11,
+  "slug": "autofa-kak-nvidia-yshchet-prychyny-oshybok-modelei-a-ne-pros"
  },
  {
   "rubric": "Research Digest",
@@ -45731,7 +45739,8 @@
   "date": "2026-12-02",
   "source": "medium:llm",
   "url": "https://medium.com/@outermostkt/the-relative-contribution-of-the-narrow-transformer-in-llms-over-time-gemini-version-79c82e6254dc",
-  "minutes": 3
+  "minutes": 3,
+  "slug": "dolia-uzkoho-transformera-v-yntellekte-llm-upala-s-100-do-15"
  },
  {
   "rubric": "Research Digest",
@@ -45805,7 +45814,8 @@
   "date": "2026-12-02",
   "source": "medium:ai-agents",
   "url": "https://medium.com/@boaz.team.research/ai-agent-verification-%EA%B2%80%EC%A6%9D-%EC%A0%84%EB%9E%B5%EA%B3%BC-%EC%8B%A0%EB%A2%B0%EC%84%B1-%ED%8F%89%EA%B0%80-f4d6dab66381",
-  "minutes": 15
+  "minutes": 15,
+  "slug": "kto-proveryt-proveriaiushcheho-piat-rabot-2026-hoda-o-veryfy"
  },
  {
   "rubric": "Toolbox",
@@ -45879,7 +45889,8 @@
   "date": "2026-12-02",
   "source": "medium:automation",
   "url": "https://medium.com/@a1lane/run-a-weekly-canary-post-to-catch-a-scheduler-that-broke-silently-12e2e499d5db",
-  "minutes": 7
+  "minutes": 7,
+  "slug": "ezhenedelnyi-kanareechnyi-post-kak-poimat-planyrovshchyk-sot"
  },
  {
   "rubric": "Toolbox",
@@ -45953,7 +45964,8 @@
   "date": "2026-12-02",
   "source": "src:habr.com",
   "url": "https://habr.com/ru/articles/1114444/",
-  "minutes": 6
+  "minutes": 6,
+  "slug": "dsh-tool-fix-plahyn-kotoryi-chynyt-oshybky-vyzova-ynstrument"
  },
  {
   "rubric": "Toolbox",
@@ -46027,7 +46039,8 @@
   "date": "2026-12-02",
   "source": "medium:ai-agents",
   "url": "https://prabhakaranjm.medium.com/thirty-minutes-on-lambda-running-long-ai-agent-tasks-without-re-architecting-9dbf9545c82f",
-  "minutes": 7
+  "minutes": 7,
+  "slug": "30-mynut-na-lambda-kak-zapuskat-dolhye-zadachy-yy-ahentov-be"
  },
  {
   "rubric": "Toolbox",
@@ -46101,6 +46114,7 @@
   "date": "2026-12-02",
   "source": "источник Signal Feed",
   "url": "https://bhatiahitesh.medium.com/the-price-you-benchmarked-is-an-option-budgeting-ai-apis-after-the-intro-offer-ends-50943eaefa64",
-  "minutes": 5
+  "minutes": 5,
+  "slug": "tsena-yz-benchmarka-eto-optsyon-vendora-kak-zakladyvat-v-biu"
  }
 ]
