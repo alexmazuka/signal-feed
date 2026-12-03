@@ -46191,7 +46191,8 @@
   "date": "2026-12-03",
   "source": "medium:prompt-engineering",
   "url": "https://medium.com/@manulovesu22/what-does-a-prompt-actually-change-6dc7fc8ad465",
-  "minutes": 9
+  "minutes": 9,
+  "slug": "chto-na-samom-dele-meniaet-prompt-piat-chastei-nadezhnoho-br"
  },
  {
   "rubric": "Toolbox",
@@ -46267,7 +46268,8 @@
   "date": "2026-12-03",
   "source": "medium:llm",
   "url": "https://medium.com/@snnchimata/stop-optimizing-for-prompt-size-measure-llm-input-tokens-per-correct-answer-c849459abca2",
-  "minutes": 11
+  "minutes": 11,
+  "slug": "tokeny-na-pravylnyi-otvet-vmesto-razmera-prompta-kak-byblyot"
  },
  {
   "rubric": "AI Signals",
@@ -46341,7 +46343,8 @@
   "date": "2026-12-03",
   "source": "medium:ai-agents",
   "url": "https://medium.com/@bervice/the-hidden-security-risk-of-ai-agents-acting-without-you-bff4170f3854",
-  "minutes": 12
+  "minutes": 12,
+  "slug": "ahent-s-pravamy-sotrudnyka-kak-yy-prevrashchaet-oshybku-yly"
  },
  {
   "rubric": "AI Signals",
@@ -46415,7 +46418,8 @@
   "date": "2026-12-03",
   "source": "medium:ai-agents",
   "url": "https://medium.com/@sonukumarbhagat/designing-production-grade-enterprise-ai-agents-patterns-for-durability-guardrails-and-scale-f8a89eced51b",
-  "minutes": 4
+  "minutes": 4,
+  "slug": "ahent-v-prodakshene-sem-ynzhenernykh-patternov-kotorye-otdel"
  },
  {
   "rubric": "Toolbox",
@@ -46489,7 +46493,8 @@
   "date": "2026-12-03",
   "source": "medium:automation",
   "url": "https://medium.com/@urvish408/i-built-an-ai-agent-that-diagnoses-ci-cd-pipeline-failures-automatically-f6b5fb96d277",
-  "minutes": 16
+  "minutes": 16,
+  "slug": "ahent-dlia-razbora-padenyi-ci-cd-v-gitlab-tolko-chytaet-obia"
  },
  {
   "rubric": "Research Digest",
@@ -46563,7 +46568,8 @@
   "date": "2026-12-03",
   "source": "medium:llm",
   "url": "https://ai4testers.medium.com/ai-behavior-field-notes-1-the-bot-said-two-attendees-the-transaction-said-otherwise-7fca9740095f",
-  "minutes": 12
+  "minutes": 12,
+  "slug": "bot-skazal-dva-uchastnyka-a-tranzaktsyia-druhoe-kak-chat-bot"
  },
  {
   "rubric": "Письмо",
@@ -46637,7 +46643,8 @@
   "date": "2026-12-03",
   "source": "medium:knowledge-management",
   "url": "https://medium.com/@osushi/ai-interviewers-need-manners-a5cb45a29efa",
-  "minutes": 5
+  "minutes": 5,
+  "slug": "manery-dlia-yy-ynterviuera-kak-nauchyt-assystenta-khvalyt-so"
  },
  {
   "rubric": "Время и фокус",
@@ -46713,7 +46720,8 @@
   "date": "2026-12-03",
   "source": "источник Signal Feed",
   "url": "https://medium.com/@warrenstart/i-give-ai-three-things-input-goal-output-a2f6f5bb85cd",
-  "minutes": 9
+  "minutes": 9,
+  "slug": "vkhod-tsel-rezultat-kak-nachat-rabotat-s-yy-s-odnoi-rutynnoi"
  },
  {
   "rubric": "Письмо",
@@ -46787,7 +46795,8 @@
   "date": "2026-12-03",
   "source": "источник Signal Feed",
   "url": "https://medium.com/@rakeshrkp708/i-replaced-my-4-hour-research-routine-with-this-3-step-ai-workflow-without-sounding-like-a-robot-eecf6d29ebe4",
-  "minutes": 8
+  "minutes": 8,
+  "slug": "try-shaha-vmesto-chetyrekh-chasov-kak-yspolzovat-yy-dlia-yss"
  },
  {
   "rubric": "Время и фокус",
@@ -46863,7 +46872,8 @@
   "date": "2026-12-03",
   "source": "источник Signal Feed",
   "url": "https://medium.com/@akufness08/dari-kewalahan-jadi-teratur-menguji-ai-sebagai-asisten-manajemen-waktu-mahasiswa-pekerja-dengan-adf76118a408",
-  "minutes": 11
+  "minutes": 11,
+  "slug": "try-versyy-prompta-dlia-raspysanyia-kak-kontekst-pro-ustalos"
  },
  {
   "rubric": "Toolbox",
@@ -46935,7 +46945,8 @@
   "date": "2026-12-03",
   "source": "medium:note-taking",
   "url": "https://medium.com/@ananshcherbina/ai-meeting-notes-without-a-bot-joining-the-call-when-it-fits-and-which-tools-do-it-832ee83626e2",
-  "minutes": 6
+  "minutes": 6,
+  "slug": "yy-zametky-so-vstrech-bez-bota-kohda-khvatyt-rekordera-na-ko"
  },
  {
   "rubric": "Research Digest",
@@ -47009,7 +47020,8 @@
   "date": "2026-12-03",
   "source": "medium:automation",
   "url": "https://medium.com/@ailuce.ai/88-of-ai-pilots-never-reach-production-here-is-how-to-be-in-the-12-a12f6f3f5c0e",
-  "minutes": 6
+  "minutes": 6,
+  "slug": "pochemu-88-yy-pylotov-ne-dokhodiat-do-prodakshena-y-chto-del"
  },
  {
   "rubric": "AI Signals",
@@ -47085,7 +47097,8 @@
   "date": "2026-12-03",
   "source": "medium:ai-agents",
   "url": "https://medium.com/@nadalwz1115/everyones-talking-about-recursive-self-improvement-rsi-0ea7591f2213",
-  "minutes": 8
+  "minutes": 8,
+  "slug": "shest-sposobov-vnedryt-rekursyvnoe-samouluchshenye-v-korpora"
  },
  {
   "rubric": "AI Signals",
@@ -47159,7 +47172,8 @@
   "date": "2026-12-03",
   "source": "medium:ai-agents",
   "url": "https://medium.com/@greenejeremya/the-foggy-world-of-ai-agents-fa9d43649db3",
-  "minutes": 60
+  "minutes": 60,
+  "slug": "tuman-vokruh-yy-ahentov-kto-upravliaet-sleduiushchym-shahom"
  },
  {
   "rubric": "Toolbox",
@@ -47233,7 +47247,8 @@
   "date": "2026-12-03",
   "source": "medium:automation",
   "url": "https://medium.com/@vinaychopda4/we-wrote-13-claude-code-skills-one-of-them-writes-an-entire-feature-73ee6b03af45",
-  "minutes": 4
+  "minutes": 4,
+  "slug": "13-navykov-claude-code-pochemu-tsennost-ne-v-heneratsyy-koda"
  },
  {
   "rubric": "Toolbox",
@@ -47313,7 +47328,8 @@
   "date": "2026-12-03",
   "source": "medium:ai-agents",
   "url": "https://medium.com/@ruslan.shevtsov.dev/build-your-own-mcp-server-b9718c69c811",
-  "minutes": 20
+  "minutes": 20,
+  "slug": "svoi-mcp-server-dlia-fycha-flahov-ahent-meniaet-konfyh-tolko"
  },
  {
   "rubric": "Toolbox",
@@ -47387,7 +47403,8 @@
   "date": "2026-12-03",
   "source": "medium:ai-agents",
   "url": "https://medium.com/@luangrezende/giving-ai-agents-a-safe-door-into-a-legacy-app-an-mcp-server-instead-of-screen-automation-d8ffa48e20ae",
-  "minutes": 4
+  "minutes": 4,
+  "slug": "mcp-server-vmesto-avtomatyzatsyy-ynterfeisa-kak-bezopasno-pu"
  },
  {
   "rubric": "Research Digest",
@@ -47461,7 +47478,8 @@
   "date": "2026-12-03",
   "source": "medium:artificial-intelligence",
   "url": "https://medium.com/@me_33787/if-ai-is-replacing-todays-juniors-who-will-become-tomorrow-s-experts-b1389cfcabbe",
-  "minutes": 5
+  "minutes": 5,
+  "slug": "kto-vyrastet-v-ekspertov-esly-yy-zabyraet-rabotu-dzhunyorov"
  },
  {
   "rubric": "AI Signals",
@@ -47535,7 +47553,8 @@
   "date": "2026-12-03",
   "source": "источник Signal Feed",
   "url": "https://medium.com/@priyaaryasr/why-is-everyone-suddenly-talking-about-fde-3530550ddda8",
-  "minutes": 8
+  "minutes": 8,
+  "slug": "ynzhener-vnedrenyia-fde-chto-delaet-rol-kakye-navyky-nuzhny"
  },
  {
   "rubric": "Toolbox",
@@ -47607,7 +47626,8 @@
   "date": "2026-12-03",
   "source": "medium:llm",
   "url": "https://medium.com/@grokybotster/stop-pasting-whole-kubernetes-logs-into-your-llm-815037005964",
-  "minutes": 5
+  "minutes": 5,
+  "slug": "lohy-kubernetes-dlia-llm-718-tysiach-symvolov-sokratylys-do"
  },
  {
   "rubric": "Toolbox",
@@ -47683,7 +47703,8 @@
   "date": "2026-12-03",
   "source": "medium:ai-agents",
   "url": "https://mykeralduxin.medium.com/playwright-test-agents-hands-on-guide-abdf44153bd3",
-  "minutes": 11
+  "minutes": 11,
+  "slug": "playwright-test-agents-chto-umeiut-planyrovshchyk-henerator"
  },
  {
   "rubric": "Toolbox",
@@ -47757,7 +47778,8 @@
   "date": "2026-12-03",
   "source": "medium:ai-agents",
   "url": "https://medium.com/@bibibo.25296/multi-tenant-ai-agents-how-to-build-one-ai-chatbot-for-all-your-clients-without-data-leakage-009f2a65631b",
-  "minutes": 12
+  "minutes": 12,
+  "slug": "odyn-chat-bot-na-20-klyentov-multytenantnaia-arkhytektura-na"
  },
  {
   "rubric": "Toolbox",
@@ -47831,7 +47853,8 @@
   "date": "2026-12-03",
   "source": "medium:llm",
   "url": "https://medium.com/@ferhatblnk/your-net-library-is-invisible-to-ai-assistants-heres-what-it-took-to-fix-mine-d6195ce9b980",
-  "minutes": 10
+  "minutes": 10,
+  "slug": "kak-sdelat-net-byblyoteku-vydymoi-dlia-yy-assystentov-llms-t"
  },
  {
   "rubric": "Toolbox",
@@ -47905,7 +47928,8 @@
   "date": "2026-12-03",
   "source": "src:habr.com",
   "url": "https://habr.com/ru/companies/ru_mts/articles/1115056/",
-  "minutes": 6
+  "minutes": 6,
+  "slug": "kak-dyzainer-za-chas-sobrala-bekloh-dyzain-ydei-v-mws-tables"
  },
  {
   "rubric": "AI Signals",
@@ -47979,6 +48003,7 @@
   "date": "2026-12-03",
   "source": "источник Signal Feed",
   "url": "https://medium.com/@atticusli/ai-for-a-b-test-analysis-what-it-gets-right-and-where-it-fails-a2eb5446bec5",
-  "minutes": 5
+  "minutes": 5,
+  "slug": "ai-v-analyze-a-b-testov-chto-avtomatyzyrovat-a-chto-ostavyt"
  }
 ]
