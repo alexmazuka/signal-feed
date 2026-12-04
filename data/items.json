@@ -48080,7 +48080,8 @@
   "date": "2026-12-04",
   "source": "источник Signal Feed",
   "url": "https://habr.com/ru/articles/1115596/",
-  "minutes": 8
+  "minutes": 8,
+  "slug": "bot-na-baze-znanyi-bez-halliutsynatsyi-model-ponymaet-klyent"
  },
  {
   "rubric": "Research Digest",
@@ -48156,7 +48157,8 @@
   "date": "2026-12-04",
   "source": "источник Signal Feed",
   "url": "https://habr.com/ru/companies/otus/articles/1108090/",
-  "minutes": 8
+  "minutes": 8,
+  "slug": "mykrobatch-4096-vmesto-512-kak-llama-cpp-uskoryl-prefyll-moe"
  },
  {
   "rubric": "Policy Radar",
@@ -48230,7 +48232,8 @@
   "date": "2026-12-04",
   "source": "источник Signal Feed",
   "url": "https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/",
-  "minutes": 5
+  "minutes": 5,
+  "slug": "kto-reshaet-chto-novostnoi-kreator-zasluzhyvaet-doveryia-che"
  },
  {
   "rubric": "Model Watch",
@@ -48302,7 +48305,8 @@
   "date": "2026-12-04",
   "source": "medium:llm",
   "url": "https://softsasi.medium.com/why-we-built-6-purpose-sized-open-weight-llms-0-8b-1e349cd4dd60",
-  "minutes": 5
+  "minutes": 5,
+  "slug": "shest-uzkospetsyalyzyrovannykh-open-weight-modelei-ot-0-8b-d"
  },
  {
   "rubric": "Policy Radar",
@@ -48374,7 +48378,8 @@
   "date": "2026-12-04",
   "source": "источник Signal Feed",
   "url": "https://concretejunglemonk.medium.com/everybody-should-stop-using-ai-a857f8ad5ba9",
-  "minutes": 12
+  "minutes": 12,
+  "slug": "ne-yspolzovat-yy-yz-za-ekolohyy-pochemu-vsem-stoyt-otkazatsi"
  },
  {
   "rubric": "AI Signals",
@@ -48448,6 +48453,7 @@
   "date": "2026-12-04",
   "source": "discover: ссылаются 4 источников",
   "url": "https://antikor.info/articles/878737-nobelevskij_laureat_pol_krugman_predupredil_o_retsessii_v_sa_v_sluchae_kraha_puzyrja_iskusstvennogo_intellekta",
-  "minutes": 8
+  "minutes": 8,
+  "slug": "kruhman-krakh-yy-puzyria-mozhet-stoyt-ynvestoram-25-trln-y-u"
  }
 ]
