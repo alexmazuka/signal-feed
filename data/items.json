@@ -48528,7 +48528,8 @@
   "date": "2026-12-05",
   "source": "src:habr.com",
   "url": "https://habr.com/ru/articles/1115888/",
-  "minutes": 8
+  "minutes": 8,
+  "slug": "kartoteka-dlia-ahenta-pasporta-zadach-v-markdown-sokratyly-c"
  },
  {
   "rubric": "Время и фокус",
@@ -48602,7 +48603,8 @@
   "date": "2026-12-05",
   "source": "источник Signal Feed",
   "url": "https://yantrakit.medium.com/ask-down-how-to-follow-one-question-past-the-easy-answer-368ebdbeadb2",
-  "minutes": 7
+  "minutes": 7,
+  "slug": "sprashyvat-vnyz-kak-proity-mymo-lehkoho-otveta-y-doity-do-pr"
  },
  {
   "rubric": "AI Signals",
@@ -48676,7 +48678,8 @@
   "date": "2026-12-05",
   "source": "discover: ссылаются 3 источников",
   "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-  "minutes": 4
+  "minutes": 4,
+  "slug": "hlavnyi-tormoz-dlia-vyshedsheho-yz-pod-kontrolia-yy-tsena-vy"
  },
  {
   "rubric": "Policy Radar",
@@ -48750,7 +48753,8 @@
   "date": "2026-12-05",
   "source": "Council on Foreign Relations (США), type rss",
   "url": "https://www.cfr.org/articles/is-ai-breaking-the-internet",
-  "minutes": 6
+  "minutes": 6,
+  "slug": "yy-nakhodyt-dyry-v-softe-bystree-chem-ykh-uspevaiut-latat-sb"
  },
  {
   "rubric": "Время и фокус",
@@ -48822,7 +48826,8 @@
   "date": "2026-12-06",
   "source": "feed:medium:ferretmartin",
   "url": "https://medium.com/@ferretmartin91/i-hired-a-team-of-ai-agents-i-became-their-worst-manager-b88bf0886836",
-  "minutes": 3
+  "minutes": 3,
+  "slug": "ahenty-rabotaiut-bez-ustaly-a-reshat-chto-hotovo-vse-ravno-v"
  },
  {
   "rubric": "AI Signals",
@@ -48896,7 +48901,8 @@
   "date": "2026-12-06",
   "source": "feed:medium:ben_newton",
   "url": "https://medium.com/@benenewton/how-ai-changed-how-i-work-a-weeks-worth-of-work-before-i-got-out-of-bed-on-saturday-70340f7af6f6",
-  "minutes": 5
+  "minutes": 5,
+  "slug": "multyahentnaia-rabota-s-ipad-kak-avtor-za-utro-subboty-zakry"
  },
  {
   "rubric": "Toolbox",
@@ -48972,7 +48978,8 @@
   "date": "2026-12-06",
   "source": "medium:artificial-intelligence",
   "url": "https://medium.com/@maxcarterwrites/my-electricity-bill-said-e-for-four-months-i-thought-it-meant-electricity-4f6e07cf46d3",
-  "minutes": 8
+  "minutes": 8,
+  "slug": "bukva-e-v-schete-za-elektrychestvo-kak-claude-razobral-hod-p"
  },
  {
   "rubric": "AI Signals",
@@ -49048,10 +49055,11 @@
   "date": "2026-12-06",
   "source": "источник Signal Feed",
   "url": "https://medium.com/@ayushkumar320/our-vectors-were-sitting-idle-heres-how-we-taught-them-to-learn-f525b85c52df",
-  "minutes": 13
+  "minutes": 13,
+  "slug": "codebuddy-kak-pamiat-dlia-kodovykh-ahentov-uchytsia-na-yspol"
  },
  {
-  "rubric": "Prompt Engineering",
+  "rubric": "AI Signals",
   "author": "Suresh Parimi",
   "title": "Промпт как устаревший код: аудит инструкций при переходе на новые модели Claude",
   "thesis": "Инструкции в системных промптах, навыках и файлах памяти – это накопленные «заплатки» под ошибки старых моделей. После смены поколения часть из них вредит или бесполезна, поэтому промпт нужно аудировать как кодовую базу: удалять, переписывать или оставлять каждую строку на основе собственных тестов.",
@@ -49124,7 +49132,8 @@
   "date": "2026-12-06",
   "source": "medium:prompt-engineering",
   "url": "https://sureshparimi.medium.com/your-prompt-is-legacy-code-a-field-audit-for-claudes-2026-models-13af7aa55f5f",
-  "minutes": 8
+  "minutes": 8,
+  "slug": "prompt-kak-ustarevshyi-kod-audyt-ynstruktsyi-pry-perekhode-n"
  },
  {
   "rubric": "AI Signals",
@@ -49198,7 +49207,8 @@
   "date": "2026-12-06",
   "source": "medium:ai-agents",
   "url": "https://medium.com/@sbaychev/2026-ai-agentic-systems-anthology-09a676964ef5",
-  "minutes": 15
+  "minutes": 15,
+  "slug": "ot-masshtabyrovanyia-modelei-k-ynzheneryy-system-chto-yzmeny"
  },
  {
   "rubric": "PKM",
@@ -49270,7 +49280,8 @@
   "date": "2026-12-06",
   "source": "medium:knowledge-management",
   "url": "https://medium.com/@jaforkalam/you-dont-need-agents-8c1bef8f20df",
-  "minutes": 4
+  "minutes": 4,
+  "slug": "ne-ahenty-a-dom-kak-otdelyt-model-ot-sostoianyia-y-sobrat-pe"
  },
  {
   "rubric": "Research Digest",
@@ -49348,7 +49359,8 @@
   "date": "2026-12-06",
   "source": "источник Signal Feed",
   "url": "https://medium.com/the-everywhere/why-friction-not-speed-was-where-the-thinking-lived-3e68196a00da",
-  "minutes": 31
+  "minutes": 31,
+  "slug": "trenye-vmesto-skorosty-pochemu-yy-ynstrumenty-razmyvaiut-pon"
  },
  {
   "rubric": "Policy Radar",
@@ -49424,7 +49436,8 @@
   "date": "2026-12-06",
   "source": "medium:artificial-intelligence",
   "url": "https://medium.com/@zhuangnaifan_92374/the-most-important-question-of-the-post-ai-era-b2772cbdc50f",
-  "minutes": 29
+  "minutes": 29,
+  "slug": "yntellekt-kak-kapytal-pochemu-yy-dyvydend-dolzhen-prynadlezh"
  },
  {
   "rubric": "AI Signals",
@@ -49498,7 +49511,8 @@
   "date": "2026-12-06",
   "source": "medium:ai-agents",
   "url": "https://medium.com/@artur.nowocin/the-agents-came-to-browse-the-stores-got-the-bill-1e35866106eb",
-  "minutes": 5
+  "minutes": 5,
+  "slug": "ahenty-pryshly-smotret-a-schet-poluchyly-mahazyny-trafyk-yy"
  },
  {
   "rubric": "Toolbox",
@@ -49572,7 +49586,8 @@
   "date": "2026-12-06",
   "source": "источник Signal Feed",
   "url": "https://medium.com/@ethanking_75887/anyone-can-get-ai-agents-very-few-train-them-well-fa03a447d3f2",
-  "minutes": 6
+  "minutes": 6,
+  "slug": "ahenta-poluchyt-lehko-obuchyt-slozhno-kak-avtor-rastyt-yy-bo"
  },
  {
   "rubric": "AI Signals",
@@ -49650,7 +49665,8 @@
   "date": "2026-12-06",
   "source": "medium:ai-agents",
   "url": "https://medium.com/@viweksharma/the-eval-set-is-the-spec-a73eb9e0cc24",
-  "minutes": 17
+  "minutes": 17,
+  "slug": "eval-nabor-kak-spetsyfykatsyia-ahenta-behaviour-spec-yz-chet"
  },
  {
   "rubric": "AI Signals",
@@ -49726,7 +49742,8 @@
   "date": "2026-12-06",
   "source": "medium:ai-agents",
   "url": "https://medium.com/@ravi.bhojani_11989/your-ai-agent-said-done-that-might-be-the-most-expensive-word-in-your-company-4512de1cfe95",
-  "minutes": 7
+  "minutes": 7,
+  "slug": "ahent-skazal-hotovo-kak-postroyt-rabochyi-protsess-hde-slovo"
  },
  {
   "rubric": "Toolbox",
@@ -49800,7 +49817,8 @@
   "date": "2026-12-06",
   "source": "medium:llm",
   "url": "https://medium.com/@testershub/how-to-test-an-ai-chatbot-before-launch-4058c5875a49",
-  "minutes": 4
+  "minutes": 4,
+  "slug": "chek-lyst-yz-10-proverok-ai-chat-bota-pered-zapuskom-ot-hall"
  },
  {
   "rubric": "AI Signals",
@@ -49876,7 +49894,8 @@
   "date": "2026-12-06",
   "source": "medium:ai-agents",
   "url": "https://medium.com/@reza.arani/your-ai-software-factory-is-only-as-good-as-its-contracts-49aa2e69870b",
-  "minutes": 29
+  "minutes": 29,
+  "slug": "kontrakty-vmesto-koda-kak-upravliat-temnoi-ai-fabrykoi-softa"
  },
  {
   "rubric": "AI Signals",
@@ -49950,7 +49969,8 @@
   "date": "2026-12-06",
   "source": "medium:ai-agents",
   "url": "https://medium.com/@abhilashini/contract-first-agent-devx-in-kiro-56a8ac5d5746",
-  "minutes": 6
+  "minutes": 6,
+  "slug": "kontrakt-vmesto-uhovorov-kak-v-kiro-zastavyt-yy-ahenta-sobli"
  },
  {
   "rubric": "AI Signals",
@@ -50024,7 +50044,8 @@
   "date": "2026-12-06",
   "source": "medium:llm",
   "url": "https://medium.com/@sivajikm/how-an-ai-agent-actually-works-in-production-9ff4d5b9aef4",
-  "minutes": 6
+  "minutes": 6,
+  "slug": "kak-ustroen-ai-ahent-v-prodakshene-desiat-sloev-ot-soobshche"
  },
  {
   "rubric": "Время и фокус",
@@ -50098,7 +50119,8 @@
   "date": "2026-12-06",
   "source": "источник Signal Feed",
   "url": "https://medium.com/@nerkarsachin16/i-deleted-every-productivity-app-for-30-days-heres-what-actually-fixed-my-focus-6fe5c67e6dad",
-  "minutes": 4
+  "minutes": 4,
+  "slug": "30-dnei-bez-prylozhenyi-dlia-produktyvnosty-try-zadachy-na-b"
  },
  {
   "rubric": "Toolbox",
@@ -50172,7 +50194,8 @@
   "date": "2026-12-06",
   "source": "источник Signal Feed",
   "url": "https://medium.com/@sulci_cache/monitoring-a-semantic-cache-what-hit-rate-tokens-saved-and-cost-saved-actually-count-3a01b406fb97",
-  "minutes": 5
+  "minutes": 5,
+  "slug": "kak-chytat-metryky-semantycheskoho-kesha-chto-na-samom-dele"
  },
  {
   "rubric": "Время и фокус",
@@ -50246,7 +50269,8 @@
   "date": "2026-12-06",
   "source": "источник Signal Feed",
   "url": "https://medium.com/@lunaris_works/how-to-run-a-status-meeting-when-you-have-a-lot-of-projects-b86714eecb06",
-  "minutes": 3
+  "minutes": 3,
+  "slug": "status-vstrecha-po-mnohym-proektam-rabota-do-zvonka-razbor-t"
  },
  {
   "rubric": "PKM",
@@ -50322,7 +50346,8 @@
   "date": "2026-12-06",
   "source": "medium:knowledge-management",
   "url": "https://medium.com/@twzg48pe/how-to-move-notebooklm-notes-into-notion-without-breaking-them-01f1592a3df9",
-  "minutes": 7
+  "minutes": 7,
+  "slug": "yz-notebooklm-v-notion-cherez-markdown-y-csv-kak-perenesty-z"
  },
  {
   "rubric": "AI Signals",
@@ -50398,7 +50423,8 @@
   "date": "2026-12-06",
   "source": "medium:ai-agents",
   "url": "https://medium.com/@hayato_c12/how-i-let-ai-update-my-five-websites-every-day-the-whole-system-diagrammed-dab90d2e5933",
-  "minutes": 12
+  "minutes": 12,
+  "slug": "piat-saitov-na-avtopylote-yy-kak-ustroen-konveier-hde-on-slo"
  },
  {
   "rubric": "Toolbox",
@@ -50472,6 +50498,7 @@
   "date": "2026-12-06",
   "source": "источник Signal Feed",
   "url": "https://medium.com/@hipangwork/the-deck-was-never-the-problem-the-outline-was-080ad1025743",
-  "minutes": 5
+  "minutes": 5,
+  "slug": "prezentatsyiu-tormozyt-ne-oformlenye-a-plan-snachala-redakty"
  }
 ]
