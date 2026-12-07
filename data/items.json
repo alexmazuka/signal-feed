@@ -50575,7 +50575,8 @@
   "date": "2026-12-07",
   "source": "medium:llm",
   "url": "https://medium.com/google-cloud/why-skill-md-two-turn-splits-and-linters-fail-to-reach-100-1f8260b12f04",
-  "minutes": 14
+  "minutes": 14,
+  "slug": "pochemu-dvukhkhodovka-y-lyntery-ne-daiut-100-kak-plahynnye-k"
  },
  {
   "rubric": "Research Digest",
@@ -50651,7 +50652,8 @@
   "date": "2026-12-07",
   "source": "источник Signal Feed",
   "url": "https://habr.com/ru/articles/1116438/",
-  "minutes": 12
+  "minutes": 12,
+  "slug": "hctide-kak-zhestkaia-fyzyka-v-dyfferentsyruemom-solvere-pryl"
  },
  {
   "rubric": "AI Signals",
@@ -50727,7 +50729,8 @@
   "date": "2026-12-07",
   "source": "medium:llm",
   "url": "https://medium.com/@molaei1996/how-to-know-if-your-ai-agent-is-actually-ready-for-production-0de505b4a4f2",
-  "minutes": 8
+  "minutes": 8,
+  "slug": "ahent-skazal-hotovo-no-sdelal-ly-on-eto-kak-test-sostoianyia"
  },
  {
   "rubric": "AI Signals",
@@ -50803,7 +50806,8 @@
   "date": "2026-12-07",
   "source": "medium:llm",
   "url": "https://medium.com/@balasaikunapareddi/i-built-a-model-router-the-savings-had-to-include-the-failures-df3d82bdf47a",
-  "minutes": 13
+  "minutes": 13,
+  "slug": "router-modelei-kotoryi-schytaet-y-provaly-kak-chestno-yzmery"
  },
  {
   "rubric": "Toolbox",
@@ -50877,7 +50881,8 @@
   "date": "2026-12-07",
   "source": "medium:llm",
   "url": "https://medium.com/codex/opus-does-the-work-fable-gives-advice-0569efbcf564",
-  "minutes": 4
+  "minutes": 4,
+  "slug": "advisor-v-claude-code-rabochaia-model-deshevle-a-sylnaia-pod"
  },
  {
   "rubric": "Research Digest",
@@ -50951,7 +50956,8 @@
   "date": "2026-12-07",
   "source": "medium:ai-agents",
   "url": "https://medium.com/@aftarahmadsami/why-wont-mobile-gui-agents-just-ask-c412e9a5171c",
-  "minutes": 7
+  "minutes": 7,
+  "slug": "mobylnye-gui-ahenty-znaiut-chto-ynstruktsyia-neodnoznachna-n"
  },
  {
   "rubric": "Toolbox",
@@ -51027,7 +51033,8 @@
   "date": "2026-12-07",
   "source": "medium:llm",
   "url": "https://medium.com/@umesh382.kushwaha/tokenspeed-vs-vllm-which-llm-inference-engine-should-you-run-for-agentic-workloads-89ea74b3814d",
-  "minutes": 19
+  "minutes": 19,
+  "slug": "tokenspeed-protyv-vllm-dlia-ahentnykh-nahruzok-komu-chto-pod"
  },
  {
   "rubric": "Model Watch",
@@ -51099,7 +51106,8 @@
   "date": "2026-12-07",
   "source": "medium:llm",
   "url": "https://medium.com/@susanwatson1931/the-minimax-m4-results-that-matter-before-an-agent-migration-a39909868f49",
-  "minutes": 5
+  "minutes": 5,
+  "slug": "minimax-m4-pered-myhratsyei-ahentov-chto-pokazaly-desiat-zad"
  },
  {
   "rubric": "Research Digest",
@@ -51173,7 +51181,8 @@
   "date": "2026-12-07",
   "source": "medium:llm",
   "url": "https://medium.com/@sharanyasenthil142/i-benchmarked-my-macs-gpu-in-pytorch-and-accidentally-caught-a-32-mb-memory-leak-d7cb6a8fe668",
-  "minutes": 6
+  "minutes": 6,
+  "slug": "32-mb-kotorye-ne-ukhodyly-yz-pamiaty-gpu-kak-peremennaia-y-s"
  },
  {
   "rubric": "Model Watch",
@@ -51247,7 +51256,8 @@
   "date": "2026-12-07",
   "source": "medium:llm",
   "url": "https://atharvesting.medium.com/parenting-a-4b-model-b35b36c6aaec",
-  "minutes": 9
+  "minutes": 9,
+  "slug": "vospytanye-4b-modely-pochemu-malenkyi-lokalnyi-ahent-lomaets"
  },
  {
   "rubric": "Research Digest",
@@ -51323,7 +51333,8 @@
   "date": "2026-12-07",
   "source": "medium:ai-agents",
   "url": "https://medium.com/@albinabel/ten-dots-on-a-river-ddc917e56853",
-  "minutes": 9
+  "minutes": 9,
+  "slug": "desiat-tochek-na-reke-yy-ahenty-v-stade-y-poodynochke-chto-p"
  },
  {
   "rubric": "Toolbox",
@@ -51397,7 +51408,8 @@
   "date": "2026-12-07",
   "source": "medium:automation",
   "url": "https://medium.com/@coremeduz/%D0%BA%D0%B5%D1%88%D0%B1%D1%8D%D0%BA-%D0%BA%D0%B0%D1%81%D1%81%D0%B0-his-%D0%B8-%D1%81%D0%BA%D0%BB%D0%B0%D0%B4-%D0%B2-%D0%BE%D0%B4%D0%BD%D0%BE%D0%B9-%D1%86%D0%B5%D0%BF%D0%BE%D1%87%D0%BA%D0%B5-%D0%BA%D0%B0%D0%BA-%D0%BC%D1%8B-%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D0%B7%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BB%D0%B8-%D1%87%D0%B0%D1%81%D1%82%D0%BD%D1%8B%D0%B9-%D0%BC%D0%B5%D0%B4%D1%86%D0%B5%D0%BD%D1%82%D1%80-%D0%B2-%D1%82%D0%B0%D1%88%D0%BA%D0%B5%D0%BD%D1%82%D0%B5-849902ebede9",
-  "minutes": 4
+  "minutes": 4,
+  "slug": "keshbek-v-odnoi-kassovoi-operatsyy-s-his-y-sklad-kak-bumazhn"
  },
  {
   "rubric": "AI Signals",
@@ -51469,7 +51481,8 @@
   "date": "2026-12-07",
   "source": "medium:ai-agents",
   "url": "https://reachchennu.medium.com/human-in-the-loop-by-design-how-ibms-ai-products-keep-people-in-control-and-how-to-extend-it-678167afcf9f",
-  "minutes": 3
+  "minutes": 3,
+  "slug": "chelovek-v-konture-kak-arkhytektura-kakye-mekhanyzmy-podtver"
  },
  {
   "rubric": "Письмо",
@@ -51543,7 +51556,8 @@
   "date": "2026-12-07",
   "source": "Wall Street Journal — paywall, ТОП-10",
   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVEE1Tml2azJ3ZURuVGpSdWZPSkQzejR1V2NqR3c2Y2RwSjViY3dwSm5HMFpTZ1FxTWhqcnpRMm9wM1BNYmprMWR3Nm1TNkRpd3AyU3dNZExNbFhhbzNQOFUxenUxU2NacHdrbHVlSEZac2NoUWpySWdPc0lsZngwS0JjcWtnc0lkQlR6LVdYanlNdw",
-  "minutes": 8
+  "minutes": 8,
+  "slug": "lyteraturnyi-myr-otrytsaet-yy-pochemu-zaprety-y-okhota-na-po"
  },
  {
   "rubric": "Research Digest",
@@ -51617,7 +51631,8 @@
   "date": "2026-12-07",
   "source": "medium:llm",
   "url": "https://medium.com/@ai4medical/maybe-ai-isnt-bad-at-reasoning-maybe-it-just-can-t-see-fbe88b01ddaf",
-  "minutes": 3
+  "minutes": 3,
+  "slug": "ne-rassuzhdenye-a-zrenye-pochemu-multymodalnye-modely-proval"
  },
  {
   "rubric": "Research Digest",
@@ -51693,7 +51708,8 @@
   "date": "2026-12-07",
   "source": "источник Signal Feed",
   "url": "https://medium.com/@jsmith0475/does-evolution-hide-reality-only-from-creatures-that-dont-think-63bb0a89b1e5",
-  "minutes": 38
+  "minutes": 38,
+  "slug": "evoliutsyia-skryvaet-realnost-tolko-ot-tekh-kto-deistvuet-po"
  },
  {
   "rubric": "AI Signals",
@@ -51771,7 +51787,8 @@
   "date": "2026-12-07",
   "source": "medium:ai-agents",
   "url": "https://medium.com/@samdapau/how-to-get-dangerously-good-with-ai-agents-the-full-setup-step-by-step-69a2242061d1",
-  "minutes": 36
+  "minutes": 36,
+  "slug": "sem-sloev-nastroiky-yy-ahentov-ot-bryfa-y-pamiaty-do-nochnoh"
  },
  {
   "rubric": "Toolbox",
@@ -51843,7 +51860,8 @@
   "date": "2026-12-07",
   "source": "источник Signal Feed",
   "url": "https://medium.com/@phamtuanchip/i-tried-openais-dot-here-s-what-i-d-actually-hand-off-to-it-6edea5b411e7",
-  "minutes": 5
+  "minutes": 5,
+  "slug": "dot-ot-openai-kakye-rutynnye-zadachy-avtor-hotov-peredat-ass"
  },
  {
   "rubric": "Model Watch",
@@ -51925,7 +51943,8 @@
   "date": "2026-12-07",
   "source": "medium:ai-agents",
   "url": "https://tatlirumeysa.medium.com/%C3%B6nce-d%C3%BC%C5%9F%C3%BCnen-modeller-ve-o1-ile-ba%C5%9Flayan-ak%C4%B1l-y%C3%BCr%C3%BCtme-d%C3%B6neminin-m%C3%BChendislik-dersleri-c850ff963993",
-  "minutes": 34
+  "minutes": 34,
+  "slug": "uroky-epokhy-o1-kak-stroyt-systemy-na-modeliakh-kotorye-snac"
  },
  {
   "rubric": "Toolbox",
@@ -52001,6 +52020,7 @@
   "date": "2026-12-07",
   "source": "GDELT",
   "url": "https://ko.com.ua/personalne_ai-_zalizo_chastina_3_era_unifikovanoyi_pam_yati_155278",
-  "minutes": 15
+  "minutes": 15,
+  "slug": "personalnyi-ai-na-unyfytsyrovannoi-pamiaty-dgx-spark-rtx-spa"
  }
 ]
