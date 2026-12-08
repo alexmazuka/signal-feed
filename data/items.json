@@ -52095,7 +52095,8 @@
   "date": "2026-12-08",
   "source": "medium:ai-agents",
   "url": "https://medium.com/prosus-ai-tech-blog/the-ai-shopkeeper-who-forgot-to-shop-a87bfbe3bb6e",
-  "minutes": 12
+  "minutes": 12,
+  "slug": "hod-raboty-yy-vladeltsev-vendynha-pomoshchnyk-ahent-perevern"
  },
  {
   "rubric": "Toolbox",
@@ -52171,7 +52172,8 @@
   "date": "2026-12-08",
   "source": "источник Signal Feed",
   "url": "https://medium.com/@halpicks/what-i-got-wrong-when-giving-instructions-to-an-ai-agent-5-lessons-from-delegating-401-sweepstakes-76e194c9bc36",
-  "minutes": 5
+  "minutes": 5,
+  "slug": "delehyrovanye-yy-ahentu-kak-svod-pravyl-piat-oshybok-na-opyt"
  },
  {
   "rubric": "AI Signals",
@@ -52243,7 +52245,8 @@
   "date": "2026-12-08",
   "source": "medium:llm",
   "url": "https://medium.com/@free_jade_llama_54/your-ai-agent-has-amnesia-7fa46d5d5087",
-  "minutes": 6
+  "minutes": 6,
+  "slug": "pamiat-yy-ahenta-eto-ne-odyn-vektornyi-mahazyn-chetyre-vyda"
  },
  {
   "rubric": "Policy Radar",
@@ -52315,7 +52318,8 @@
   "date": "2026-12-08",
   "source": "medium:ai-agents",
   "url": "https://arckadl.medium.com/agentic-ai-who-is-accountable-when-the-ai-takes-the-action-2ad90f003a2c",
-  "minutes": 3
+  "minutes": 3,
+  "slug": "kohda-ahent-deistvuet-ot-ymeny-kompanyy-shest-kontrolei-y-re"
  },
  {
   "rubric": "AI Signals",
@@ -52389,7 +52393,8 @@
   "date": "2026-12-08",
   "source": "medium:ai-agents",
   "url": "https://medium.com/@kadamshravani187/multi-agent-ai-with-guardrails-let-code-check-the-numbers-not-the-llm-6c498ee9e77f",
-  "minutes": 4
+  "minutes": 4,
+  "slug": "agentdesk-multyahentnaia-systema-hde-llm-pyshet-tekst-a-kod"
  },
  {
   "rubric": "AI Signals",
@@ -52461,7 +52466,8 @@
   "date": "2026-12-08",
   "source": "medium:llm",
   "url": "https://medium.com/@rajputpritam619/stop-calling-everything-an-ai-agent-1ef53bfd354e",
-  "minutes": 5
+  "minutes": 5,
+  "slug": "ahent-yly-vorkflou-kak-otlychyt-y-chto-stroyt-chtoby-ne-pere"
  },
  {
   "rubric": "AI Signals",
@@ -52535,7 +52541,8 @@
   "date": "2026-12-08",
   "source": "источник Signal Feed",
   "url": "https://medium.com/@asula_74768/the-hours-your-team-cant-bill-42fccf5cd0ef",
-  "minutes": 4
+  "minutes": 4,
+  "slug": "chasy-kotorye-nelzia-vystavyt-klyentu-kak-ubrat-ruchnoi-vvod"
  },
  {
   "rubric": "AI Signals",
@@ -52609,7 +52616,8 @@
   "date": "2026-12-08",
   "source": "источник Signal Feed",
   "url": "https://medium.com/@smbrovda/i-come-from-the-sales-world-i-run-my-ai-bots-like-a-sales-team-503e8ce1fcd0",
-  "minutes": 5
+  "minutes": 5,
+  "slug": "komanda-yy-botov-po-zakonam-otdela-prodazh-odna-zona-odna-ts"
  },
  {
   "rubric": "Toolbox",
@@ -52681,7 +52689,8 @@
   "date": "2026-12-08",
   "source": "medium:ai-agents",
   "url": "https://firaskhalife.medium.com/claude-code-subagents-and-big-mcp-catalogs-check-your-tools-allowlist-a0a7a2b68139",
-  "minutes": 5
+  "minutes": 5,
+  "slug": "odno-slovo-v-allowlist-pochemu-subahent-claude-code-startuet"
  },
  {
   "rubric": "Toolbox",
@@ -52757,7 +52766,8 @@
   "date": "2026-12-08",
   "source": "medium:artificial-intelligence",
   "url": "https://medium.com/@wkeusgyvjdg/return-tool-results-with-correct-identifiers-explicit-boundaries-and-reliable-empty-states-869a9f58baff",
-  "minutes": 10
+  "minutes": 10,
+  "slug": "rezultat-vyzova-ynstrumenta-kak-vernut-eho-modely-chtoby-pus"
  },
  {
   "rubric": "Toolbox",
@@ -52831,7 +52841,8 @@
   "date": "2026-12-08",
   "source": "medium:ai-agents",
   "url": "https://medium.com/@core.agnihotri/token-efficient-ai-coding-agent-for-xcode-swift-6be58c037ef5",
-  "minutes": 5
+  "minutes": 5,
+  "slug": "ekonomnye-yy-ahenty-dlia-xcode-y-swift-trekhurovnevyi-kontek"
  },
  {
   "rubric": "AI Signals",
@@ -52905,7 +52916,8 @@
   "date": "2026-12-08",
   "source": "источник Signal Feed",
   "url": "https://medium.com/@tuanvietle/personal-ai-agents-insurance-shopping-australia-7ff89d4a22b8",
-  "minutes": 12
+  "minutes": 12,
+  "slug": "personalnye-yy-ahenty-y-strakhovanye-koho-ahent-vkliuchyt-v"
  },
  {
   "rubric": "Письмо",
@@ -52979,6 +52991,7 @@
   "date": "2026-12-08",
   "source": "источник Signal Feed",
   "url": "https://medium.com/@mrpeteramajor/your-homepage-slider-is-hiding-your-best-line-976c09b244f1",
-  "minutes": 4
+  "minutes": 4,
+  "slug": "slaider-na-hlavnoi-priachet-luchshuiu-frazu-pochemu-soobshch"
  }
 ]
