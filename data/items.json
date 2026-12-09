@@ -53066,7 +53066,8 @@
   "date": "2026-12-09",
   "source": "src:habr.com",
   "url": "https://habr.com/ru/articles/1117116/",
-  "minutes": 7
+  "minutes": 7,
+  "slug": "mezhdu-ludomanyei-y-fobyei-pochemu-vyyhryvaiut-te-kto-znaet"
  },
  {
   "rubric": "AI Signals",
@@ -53140,7 +53141,8 @@
   "date": "2026-12-09",
   "source": "feed:substack:unknown",
   "url": "https://wisecon.substack.com/p/welcome-to-the-wisdom-economy",
-  "minutes": 10
+  "minutes": 10,
+  "slug": "ekonomyka-mudrosty-pochemu-yy-zakryvaet-eru-znanyi-y-chto-os"
  },
  {
   "rubric": "Письмо",
@@ -53214,7 +53216,8 @@
   "date": "2026-12-09",
   "source": "источник Signal Feed",
   "url": "https://diversespoetry.medium.com/the-art-of-subtext-five-concepts-that-will-help-you-improve-your-own-writing-in-poetry-poet-0238730ba38e",
-  "minutes": 5
+  "minutes": 5,
+  "slug": "podtekst-v-poezyy-po-charlzu-baksteru-piat-pryemov-kotorye-d"
  },
  {
   "rubric": "Policy Radar",
@@ -53286,7 +53289,8 @@
   "date": "2026-12-09",
   "source": "создан импортом ua",
   "url": "https://biz.liga.net/ua/other-industries/opinion/yak-shi-pozbavyv-saas-servisy-holovnoho-vazhelia-shantazhu",
-  "minutes": 3
+  "minutes": 3,
+  "slug": "shi-lamaie-zamok-saas-koly-pereizd-deshevshaie-kliienta-dovo"
  },
  {
   "rubric": "Toolbox",
@@ -53362,7 +53366,8 @@
   "date": "2026-12-09",
   "source": "src:habr.com",
   "url": "https://habr.com/ru/companies/bothub/articles/1117258/",
-  "minutes": 9
+  "minutes": 9,
+  "slug": "mcp-server-zametok-na-python-za-70-strok-arkhytektura-protok"
  },
  {
   "rubric": "Research Digest",
@@ -53434,6 +53439,7 @@
   "date": "2026-12-09",
   "source": "источник Signal Feed",
   "url": "https://habr.com/ru/companies/tbank/articles/1114050/",
-  "minutes": 10
+  "minutes": 10,
+  "slug": "karta-toplyva-za-piat-dnei-platezhy-vmesto-ostatkov-raschet"
  }
 ]
