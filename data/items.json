@@ -53516,7 +53516,8 @@
   "date": "2026-12-10",
   "source": "medium:ai-agents",
   "url": "https://medium.com/@kameshwar2004/change-the-context-not-the-model-what-context-engineering-actually-fixes-in-ai-agents-b8983ff5d6a4",
-  "minutes": 8
+  "minutes": 8,
+  "slug": "kontekst-vazhnee-modely-chto-ymenno-podnymaet-nadezhnost-yy"
  },
  {
   "rubric": "Research Digest",
@@ -53590,7 +53591,8 @@
   "date": "2026-12-10",
   "source": "источник Signal Feed",
   "url": "https://medium.com/@syedmuntasir/excellent-engines-no-steering-what-self-training-ai-agents-still-cannot-do-eb225c66a2be",
-  "minutes": 4
+  "minutes": 4,
+  "slug": "dvyzhky-otlychnye-rulia-net-chto-samoobuchaiushchyesia-yy-ah"
  },
  {
   "rubric": "AI Signals",
@@ -53664,7 +53666,8 @@
   "date": "2026-12-10",
   "source": "medium:llm",
   "url": "https://halkwindsofficial.medium.com/your-ai-agent-passed-the-demo-here-is-what-it-has-to-pass-next-b74c62781bc2",
-  "minutes": 9
+  "minutes": 9,
+  "slug": "try-barera-mezhdu-demo-yy-ahenta-y-prodakshenom-otsenka-prav"
  },
  {
   "rubric": "Research Digest",
@@ -53740,7 +53743,8 @@
   "date": "2026-12-10",
   "source": "medium:llm",
   "url": "https://srikanthdoddi.medium.com/i-thought-training-a-coding-agent-needed-32-h100s-a-new-paper-matches-it-for-335-46c45442f49e",
-  "minutes": 17
+  "minutes": 17,
+  "slug": "tmin-kak-obuchyt-termynalnoho-ahenta-za-335-vmesto-6400-y-po"
  },
  {
   "rubric": "AI Signals",
@@ -53812,6 +53816,7 @@
   "date": "2026-12-10",
   "source": "источник Signal Feed",
   "url": "https://danielzivica.medium.com/who-buys-the-output-84b1b2308e05",
-  "minutes": 4
+  "minutes": 4,
+  "slug": "kto-kupyt-produktsyiu-pochemu-deshevyi-yy-trud-mozhet-obrush"
  }
 ]
