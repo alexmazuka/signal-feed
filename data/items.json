@@ -53895,7 +53895,8 @@
   "date": "2026-12-11",
   "source": "medium:ai-agents",
   "url": "https://xavidop.medium.com/memory-and-knowledge-in-a-software-factory-the-five-levels-of-k%C5%8Dj%C5%8D-783705343914",
-  "minutes": 20
+  "minutes": 20,
+  "slug": "piat-urovnei-pamiaty-dlia-kodynh-ahentov-kak-k-j-khranyt-zna"
  },
  {
   "rubric": "Toolbox",
@@ -53971,7 +53972,8 @@
   "date": "2026-12-11",
   "source": "medium:ai-agents",
   "url": "https://rahuulmiishra.medium.com/12-ideas-you-need-to-work-well-with-ai-coding-agents-650efc7c1f75",
-  "minutes": 14
+  "minutes": 14,
+  "slug": "12-ydei-raboty-s-yy-ahentamy-dlia-koda-kak-upravliat-konteks"
  },
  {
   "rubric": "Policy Radar",
@@ -54045,7 +54047,8 @@
   "date": "2026-12-11",
   "source": "источник Signal Feed",
   "url": "https://www.niemanlab.org/2026/12/social-media-is-in-the-media-business-so-why-isnt-the-media-in-the-social-media-business/",
-  "minutes": 4
+  "minutes": 4,
+  "slug": "vystroyt-sobstvennuiu-sotsset-pochemu-yzdately-dolzhny-perek"
  },
  {
   "rubric": "AI Signals",
@@ -54117,6 +54120,7 @@
   "date": "2026-12-11",
   "source": "discover: ссылаются 3 источников",
   "url": "https://www.404media.co/perfect-intelligent-media/",
-  "minutes": 4
+  "minutes": 4,
+  "slug": "perfect-y-yntellektualnye-medya-beskonechnaia-lenta-hde-vyde"
  }
 ]
