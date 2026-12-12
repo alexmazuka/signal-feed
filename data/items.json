@@ -54199,7 +54199,8 @@
   "date": "2026-12-12",
   "source": "medium:llm",
   "url": "https://medium.com/@balasaikunapareddi/i-built-an-agent-that-learns-from-its-own-mistakes-then-i-turned-the-learning-off-e18037f8c61b",
-  "minutes": 16
+  "minutes": 16,
+  "slug": "ahent-s-pamiatiu-ob-oshybkakh-chto-pokazal-kontrolnyi-prohon"
  },
  {
   "rubric": "AI Signals",
@@ -54273,7 +54274,8 @@
   "date": "2026-12-12",
   "source": "источник Signal Feed",
   "url": "https://medium.com/@programwithutkarsh/vibe-coding-is-easy-building-reliable-software-is-still-hard-887b4126ff14",
-  "minutes": 5
+  "minutes": 5,
+  "slug": "vaib-kodynh-bystr-no-nadezhnost-daiut-ynzhenernye-praktyky-c"
  },
  {
   "rubric": "Research Digest",
@@ -54345,7 +54347,8 @@
   "date": "2026-12-12",
   "source": "medium:ai-agents",
   "url": "https://medium.com/ai-all-in/working-code-isnt-the-same-as-merge-ready-f8d666b8768a",
-  "minutes": 6
+  "minutes": 6,
+  "slug": "rabotaiushchyi-kod-eshche-ne-hotovyi-k-slyianyiu-zachem-nuzh"
  },
  {
   "rubric": "Research Digest",
@@ -54419,7 +54422,8 @@
   "date": "2026-12-12",
   "source": "medium:ai-agents",
   "url": "https://medium.com/@bhanvi.nayer/you-cant-unit-test-an-ai-agent-so-how-do-you-evaluate-it-b3c1a030f27b",
-  "minutes": 4
+  "minutes": 4,
+  "slug": "llm-as-a-judge-kak-odna-model-proveriaet-druhuiu-y-pochemu-z"
  },
  {
   "rubric": "AI Signals",
@@ -54493,7 +54497,8 @@
   "date": "2026-12-12",
   "source": "источник Signal Feed",
   "url": "https://medium.com/@sahildharmadhikari/the-agent-did-the-right-thing-the-wrong-way-why-outcome-only-ai-evaluations-are-dangerous-b5ad6d949d9a",
-  "minutes": 7
+  "minutes": 7,
+  "slug": "pravylnyi-rezultat-nepravylnym-putem-pochemu-otsenyvat-yy-ah"
  },
  {
   "rubric": "AI Signals",
@@ -54567,7 +54572,8 @@
   "date": "2026-12-12",
   "source": "medium:ai-agents",
   "url": "https://medium.com/@preetham.nadig_64446/the-backup-the-agent-could-also-delete-recoverability-is-the-other-half-of-least-privilege-a45859b3eb3b",
-  "minutes": 8
+  "minutes": 8,
+  "slug": "bekap-kotoryi-ahent-tozhe-mozhet-udalyt-vosstanovymost-kak-v"
  },
  {
   "rubric": "Toolbox",
@@ -54641,7 +54647,8 @@
   "date": "2026-12-12",
   "source": "medium:automation",
   "url": "https://medium.com/@techie.fellow/how-to-build-a-company-wide-claude-skills-library-governance-naming-team-rollout-964786646b03",
-  "minutes": 5
+  "minutes": 5,
+  "slug": "byblyoteka-claude-skills-dlia-vsei-kompanyy-try-urovnia-neim"
  },
  {
   "rubric": "Toolbox",
@@ -54717,7 +54724,8 @@
   "date": "2026-12-12",
   "source": "medium:llm",
   "url": "https://medium.com/@srim7854/llm-tokenization-how-text-becomes-something-an-ai-can-understand-135167fe11c7",
-  "minutes": 7
+  "minutes": 7,
+  "slug": "tokenyzatsyia-v-llm-kak-tekst-prevrashchaetsia-v-chysla-y-po"
  },
  {
   "rubric": "Research Digest",
@@ -54791,7 +54799,8 @@
   "date": "2026-12-12",
   "source": "medium:ai-agents",
   "url": "https://medium.com/@nexus5mike5/code-got-cheap-maths-got-solved-data-stayed-hard-what-survives-2027-in-banking-ai-cdcbd01485b4",
-  "minutes": 7
+  "minutes": 7,
+  "slug": "kod-podeshevel-matematyka-reshena-dannye-ostalys-trudnymy-vo"
  },
  {
   "rubric": "Research Digest",
@@ -54865,7 +54874,8 @@
   "date": "2026-12-12",
   "source": "medium:llm",
   "url": "https://medium.com/@syed_ali/stop-arguing-rag-vs-fine-tuning-compute-the-crossover-674253e3da86",
-  "minutes": 18
+  "minutes": 18,
+  "slug": "rag-doobuchenye-yly-dlynnyi-kontekst-kak-poschytat-tochku-be"
  },
  {
   "rubric": "Research Digest",
@@ -54937,7 +54947,8 @@
   "date": "2026-12-12",
   "source": "medium:llm",
   "url": "https://medium.com/99p-labs/the-crash-counts-were-right-what-could-the-chart-actually-tell-us-ba4007ef7a0f",
-  "minutes": 6
+  "minutes": 6,
+  "slug": "vernye-tsyfry-lozhnyi-vyvod-kak-testyrovaly-yy-ahenta-stroia"
  },
  {
   "rubric": "AI Signals",
@@ -55013,7 +55024,8 @@
   "date": "2026-12-12",
   "source": "medium:ai-agents",
   "url": "https://medium.com/@alozeus1/powerful-but-caged-how-we-built-ai-agents-into-acaciahire-and-why-were-switching-them-on-slowly-f1591b669c38",
-  "minutes": 9
+  "minutes": 9,
+  "slug": "ahenty-v-kletke-kak-acaciahire-vstroyla-vosem-yy-ahentov-y-p"
  },
  {
   "rubric": "AI Signals",
@@ -55089,7 +55101,8 @@
   "date": "2026-12-12",
   "source": "medium:llm",
   "url": "https://medium.com/@vikram.writes/the-hidden-complexity-of-building-agentic-ai-my-journey-with-langgraph-and-mcp-2f3d569538ea",
-  "minutes": 9
+  "minutes": 9,
+  "slug": "ot-odnoho-svobodnoho-ahenta-k-hrafu-chemu-uchyt-promyshlenna"
  },
  {
   "rubric": "Toolbox",
@@ -55163,7 +55176,8 @@
   "date": "2026-12-12",
   "source": "medium:ai-agents",
   "url": "https://medium.com/@matif2k13/build-a-team-of-langgraph-agents-the-supervisor-pattern-5a5657c9a502",
-  "minutes": 14
+  "minutes": 14,
+  "slug": "supervaizer-v-langgraph-kak-sobrat-komandu-uzkykh-ahentov-vm"
  },
  {
   "rubric": "Toolbox",
@@ -55237,7 +55251,8 @@
   "date": "2026-12-12",
   "source": "источник Signal Feed",
   "url": "https://medium.com/@kamalsilva/ai-agent-api-key-security-after-pipedream-a-swap-list-e44dcc9b69c9",
-  "minutes": 5
+  "minutes": 5,
+  "slug": "posle-yntsydenta-pipedream-kakye-kliuchy-derzhat-u-yy-ahenta"
  },
  {
   "rubric": "Toolbox",
@@ -55311,7 +55326,8 @@
   "date": "2026-12-12",
   "source": "medium:ai-agents",
   "url": "https://medium.com/@grokybotster/stop-pasting-whole-python-profiler-output-into-your-llm-cd53a32b0b81",
-  "minutes": 6
+  "minutes": 6,
+  "slug": "ne-vstavliaite-profail-tselykom-v-llm-kak-196-tysiach-symvol"
  },
  {
   "rubric": "AI Signals",
@@ -55385,7 +55401,8 @@
   "date": "2026-12-12",
   "source": "medium:ai-agents",
   "url": "https://oguzhanaslann.medium.com/when-success-isnt-success-the-challenge-of-ai-agent-observability-fd76a86744d3",
-  "minutes": 7
+  "minutes": 7,
+  "slug": "nabliudaemost-yy-ahentov-pochemu-200-ok-ne-znachyt-uspekh-y"
  },
  {
   "rubric": "Policy Radar",
@@ -55459,7 +55476,8 @@
   "date": "2026-12-12",
   "source": "discover: ссылаются 2 источников",
   "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
-  "minutes": 5
+  "minutes": 5,
+  "slug": "gitlab-19-2-taino-vstrayvaet-v-kazhduiu-stranytsu-skrytye-yn"
  },
  {
   "rubric": "Toolbox",
@@ -55531,7 +55549,8 @@
   "date": "2026-12-12",
   "source": "источник Signal Feed",
   "url": "https://medium.com/@dominiclubanski/your-ai-agent-works-but-can-you-afford-to-let-it-run-fc6a4a6c5cfe",
-  "minutes": 3
+  "minutes": 3,
+  "slug": "biudzhet-dlia-yy-ahenta-rezervyrovat-do-vyzova-a-ne-schytat"
  },
  {
   "rubric": "Toolbox",
@@ -55605,7 +55624,8 @@
   "date": "2026-12-12",
   "source": "medium:ai-agents",
   "url": "https://medium.com/@bhuvanboddu08/a-diff-is-not-a-changelog-9ae04fe91934",
-  "minutes": 8
+  "minutes": 8,
+  "slug": "diff-ne-raven-changelog-kak-pokazat-chto-slomaetsia-v-api-y"
  },
  {
   "rubric": "Model Watch",
@@ -55679,7 +55699,8 @@
   "date": "2026-12-12",
   "source": "источник Signal Feed",
   "url": "https://habr.com/ru/articles/1118924/",
-  "minutes": 4
+  "minutes": 4,
+  "slug": "qwen4-35b-a3b-na-rtx-pro-6000-v-llama-cpp-medlennee-qwen3-6"
  },
  {
   "rubric": "Research Digest",
@@ -55755,7 +55776,8 @@
   "date": "2026-12-12",
   "source": "medium:llm",
   "url": "https://medium.com/@ChetanGadhiy017/can-a-small-local-model-find-and-fix-security-bugs-what-i-learned-fine-tuning-a-7b-model-d7778a8ef837",
-  "minutes": 5
+  "minutes": 5,
+  "slug": "vulnrefine-chto-mozhet-lokalnaia-7b-model-v-poyske-y-yspravl"
  },
  {
   "rubric": "Research Digest",
@@ -55829,7 +55851,8 @@
   "date": "2026-12-12",
   "source": "medium:llm",
   "url": "https://medium.com/@imchaitanya/small-language-models-as-tool-calling-agents-on-edge-hardware-f7222828f8ea",
-  "minutes": 18
+  "minutes": 18,
+  "slug": "malye-modely-kak-ahenty-s-vyzovom-ynstrumentov-na-noutbuke-h"
  },
  {
   "rubric": "Policy Radar",
@@ -55903,7 +55926,8 @@
   "date": "2026-12-12",
   "source": "medium:ai-agents",
   "url": "https://medium.com/@bitcot.insider/epic-ehr-integration-in-2027-how-ai-agents-change-the-rules-apis-costs-timelines-111963cf67a7",
-  "minutes": 5
+  "minutes": 5,
+  "slug": "yntehratsyia-s-epic-v-2027-hodu-api-pochty-besplatny-doroho"
  },
  {
   "rubric": "AI Signals",
@@ -55975,6 +55999,7 @@
   "date": "2026-12-12",
   "source": "научпоп",
   "url": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
-  "minutes": 5
+  "minutes": 5,
+  "slug": "openai-vpervye-raskryla-vodnyi-y-enerhetycheskyi-sled-zapros"
  }
 ]
