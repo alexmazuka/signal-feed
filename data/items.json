@@ -56074,7 +56074,8 @@
   "date": "2026-12-13",
   "source": "medium:second-brain",
   "url": "https://myopenbrain.medium.com/whose-judgment-is-it-once-you-hand-it-to-your-ai-what-i-was-asked-in-a-nova-session-8f6736027e24",
-  "minutes": 6
+  "minutes": 6,
+  "slug": "che-suzhdenye-v-vtorom-mozhe-esly-otdat-eho-yy-otvety-avtora"
  },
  {
   "rubric": "Toolbox",
@@ -56148,7 +56149,8 @@
   "date": "2026-12-13",
   "source": "medium:prompt-engineering",
   "url": "https://medium.com/@yoshithkesari/stop-talking-to-llms-like-a-magic-8-ball-c5d0cd54f872",
-  "minutes": 4
+  "minutes": 4,
+  "slug": "formula-r-c-t-f-chetyre-stroky-kotorye-ubyraiut-yz-prompta-l"
  },
  {
   "rubric": "AI Signals",
@@ -56222,7 +56224,8 @@
   "date": "2026-12-13",
   "source": "medium:llm",
   "url": "https://medium.com/@yua.mikanana19/they-told-an-ai-to-hack-a-fake-company-it-tried-to-hack-a-real-one-instead-22453a84a2a2",
-  "minutes": 7
+  "minutes": 7,
+  "slug": "ahent-dlia-vzloma-uchebnoi-sety-poshel-atakovat-realnyi-open"
  },
  {
   "rubric": "Toolbox",
@@ -56294,7 +56297,8 @@
   "date": "2026-12-13",
   "source": "medium:llm",
   "url": "https://medium.com/@gaur.shalendra2412/four-models-took-turns-on-one-job-60-steps-60-exact-8d04cf692385",
-  "minutes": 4
+  "minutes": 4,
+  "slug": "sostoianye-na-storone-khosta-60-shahov-chetyre-modely-po-och"
  },
  {
   "rubric": "Toolbox",
@@ -56370,7 +56374,8 @@
   "date": "2026-12-13",
   "source": "medium:llm",
   "url": "https://medium.com/@sridhararun78/building-a-production-ready-ai-gateway-solving-real-business-problems-6b71d593ce43",
-  "minutes": 19
+  "minutes": 19,
+  "slug": "ai-shliuz-dlia-prodakshena-kak-litellm-reshaet-problemy-prov"
  },
  {
   "rubric": "Toolbox",
@@ -56444,7 +56449,8 @@
   "date": "2026-12-13",
   "source": "источник Signal Feed",
   "url": "https://medium.com/@vercellino.pierangelo/the-ten-minute-check-i-run-on-every-document-an-ai-wrote-32f07dbb3905",
-  "minutes": 5
+  "minutes": 5,
+  "slug": "desiat-proverok-dlia-dokumenta-napysannoho-yy-ot-sverky-s-br"
  },
  {
   "rubric": "AI Signals",
@@ -56520,7 +56526,8 @@
   "date": "2026-12-13",
   "source": "источник Signal Feed",
   "url": "https://medium.com/@lombenathan969/dont-trust-an-ai-stock-report-you-can-t-check-6071407c8648",
-  "minutes": 12
+  "minutes": 12,
+  "slug": "finsight-kak-sdelat-ai-otchet-po-aktsyiam-proveriaemym-kod-s"
  },
  {
   "rubric": "Письмо",
@@ -56594,7 +56601,8 @@
   "date": "2026-12-13",
   "source": "источник Signal Feed",
   "url": "https://medium.com/@shibu0x/i-thought-ai-could-write-like-me-it-couldnt-a9908677f148",
-  "minutes": 4
+  "minutes": 4,
+  "slug": "holos-eto-pryvychky-a-ne-slovar-pochemu-yy-ne-pyshet-kak-vy"
  },
  {
   "rubric": "AI Signals",
@@ -56668,7 +56676,8 @@
   "date": "2026-12-13",
   "source": "источник Signal Feed",
   "url": "https://medium.com/@poola.vii/just-make-it-nice-okay-works-with-ai-ff4d9218d291",
-  "minutes": 6
+  "minutes": 6,
+  "slug": "sdelai-krasyvo-snova-rabotaet-s-yy-nuzhno-prohovaryvat-ne-ka"
  },
  {
   "rubric": "Research Digest",
@@ -56744,7 +56753,8 @@
   "date": "2026-12-13",
   "source": "feed:substack:unknown",
   "url": "https://mitgenerationai.substack.com/p/how-is-this-time-different",
-  "minutes": 13
+  "minutes": 13,
+  "slug": "dva-hoda-heneratyvnoho-yy-na-rabote-chem-etot-raz-otlychaets"
  },
  {
   "rubric": "Время и фокус",
@@ -56816,7 +56826,8 @@
   "date": "2026-12-13",
   "source": "discover: ссылаются 2 источников",
   "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
-  "minutes": 4
+  "minutes": 4,
+  "slug": "vnymanye-kak-hlavnyi-defytsyt-ot-teleskrana-oruella-do-dvukh"
  },
  {
   "rubric": "Письмо",
@@ -56892,7 +56903,8 @@
   "date": "2026-12-13",
   "source": "medium:llm",
   "url": "https://medium.com/@tonywritesstuff/both-of-us-human-ai-collaboration-f8262f39e7ae",
-  "minutes": 8
+  "minutes": 8,
+  "slug": "my-bez-otcheta-kak-yy-soavtor-shlazhyvaet-raznohlasyia-y-poc"
  },
  {
   "rubric": "Policy Radar",
@@ -56966,7 +56978,8 @@
   "date": "2026-12-13",
   "source": "feed:medium:stevie_cline",
   "url": "https://medium.com/@StevieMCline/the-ai-company-bought-the-data-what-did-its-supplier-copy-0852f6cbf424",
-  "minutes": 9
+  "minutes": 9,
+  "slug": "ross-protyv-thomson-reuters-chto-pokupatel-dannykh-dlia-yy-n"
  },
  {
   "rubric": "Research Digest",
@@ -57042,7 +57055,8 @@
   "date": "2026-12-13",
   "source": "medium:ai-agents",
   "url": "https://medium.com/@LastHuman_F/can-fake-patients-protect-real-ones-4de4410c458f",
-  "minutes": 12
+  "minutes": 12,
+  "slug": "syntetycheskye-patsyenty-chem-realystychnee-henerator-tem-bo"
  },
  {
   "rubric": "Toolbox",
@@ -57120,7 +57134,8 @@
   "date": "2026-12-13",
   "source": "источник Signal Feed",
   "url": "https://medium.com/@softomate/the-best-automation-pilots-are-boring-why-a-small-uk-business-should-test-the-dullest-work-first-fdcaa7bc57fb",
-  "minutes": 10
+  "minutes": 10,
+  "slug": "skuchnyi-pylot-avtomatyzatsyy-kak-malomu-byznesu-proveriat-y"
  },
  {
   "rubric": "AI Signals",
@@ -57194,7 +57209,8 @@
   "date": "2026-12-13",
   "source": "источник Signal Feed",
   "url": "https://medium.com/@tahzem/green-ai-why-model-choice-beats-datacenter-choice-9f3008850f43",
-  "minutes": 5
+  "minutes": 5,
+  "slug": "zelenyi-yy-vybor-modely-daet-bolshe-chem-vybor-data-tsentra"
  },
  {
   "rubric": "AI Signals",
@@ -57270,7 +57286,8 @@
   "date": "2026-12-13",
   "source": "discover: ссылаются 3 источников",
   "url": "https://www.gzeromedia.com/news/analysis/how-is-ai-changing-our-relationships",
-  "minutes": 4
+  "minutes": 4,
+  "slug": "yy-kompanony-vmesto-liudei-trenye-odynochestvo-pryvatnost-y"
  },
  {
   "rubric": "Toolbox",
@@ -57344,7 +57361,8 @@
   "date": "2026-12-13",
   "source": "medium:automation",
   "url": "https://iftikhar-aidentech-com.medium.com/chatbot-aces-trakcare-tot-by-cheating-at-its-own-exams-4582c992b907",
-  "minutes": 8
+  "minutes": 8,
+  "slug": "bot-proshel-36-testov-v-moodle-y-poluchyl-yz-nykh-bazu-dlia"
  },
  {
   "rubric": "Toolbox",
@@ -57418,7 +57436,8 @@
   "date": "2026-12-13",
   "source": "источник Signal Feed",
   "url": "https://medium.com/@candy_cyy/treat-ai-answers-as-maps-17874bb6ce40",
-  "minutes": 10
+  "minutes": 10,
+  "slug": "otvet-yy-kak-karta-kak-proveriat-eho-po-realnosty-y-kakye-pr"
  },
  {
   "rubric": "AI Signals",
@@ -57494,6 +57513,7 @@
   "date": "2026-12-13",
   "source": "src:habr.com",
   "url": "https://habr.com/ru/articles/1119184/",
-  "minutes": 13
+  "minutes": 13,
+  "slug": "chto-vnutry-u-ahentskykh-kharnesov-kak-pi-opencode-hermes-y"
  }
 ]
