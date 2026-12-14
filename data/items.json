@@ -57588,7 +57588,8 @@
   "date": "2026-12-14",
   "source": "источник Signal Feed",
   "url": "https://medium.com/@mintstudio/the-copy-paste-tax-what-to-automate-first-when-you-are-the-only-employee-3a4c925735c3",
-  "minutes": 7
+  "minutes": 7,
+  "slug": "naloh-na-copy-paste-chto-avtomatyzyrovat-pervym-esly-vy-edyn"
  },
  {
   "rubric": "Research Digest",
@@ -57662,7 +57663,8 @@
   "date": "2026-12-14",
   "source": "medium:llm",
   "url": "https://medium.com/@abdulmunimjundurahman/llm-judges-drift-what-classic-machine-learning-taught-me-about-evals-0142f6116d8b",
-  "minutes": 6
+  "minutes": 6,
+  "slug": "sudia-llm-dreifuet-kak-monytorynh-yz-klassycheskoho-ml-pomoh"
  },
  {
   "rubric": "Research Digest",
@@ -57738,7 +57740,8 @@
   "date": "2026-12-14",
   "source": "medium:llm",
   "url": "https://medium.com/@brejesh.bala/a-bare-harness-outscored-claude-code-codex-and-gemini-cli-11-times-its-own-stats-back-under-half-e28d8ef3724e",
-  "minutes": 11
+  "minutes": 11,
+  "slug": "holyi-harness-yz-202-slov-oboshel-claude-code-codex-y-gemini"
  },
  {
   "rubric": "Research Digest",
@@ -57814,7 +57817,8 @@
   "date": "2026-12-14",
   "source": "medium:llm",
   "url": "https://komalvardhan.medium.com/i-put-an-llm-on-top-of-my-knowledge-graph-it-bought-2-7-points-for-12x-the-cost-e080f35eb45b",
-  "minutes": 6
+  "minutes": 6,
+  "slug": "hraf-znanyi-protyv-llm-nadstroika-yz-claude-dala-2-7-punkta"
  },
  {
   "rubric": "AI Signals",
@@ -57888,7 +57892,8 @@
   "date": "2026-12-14",
   "source": "medium:ai-agents",
   "url": "https://fleker.medium.com/accidentally-letting-my-agents-go-rogue-8d5b2623773a",
-  "minutes": 3
+  "minutes": 3,
+  "slug": "ahent-retsenzent-bez-prysmotra-kak-nochnaia-avtomatyzatsyia"
  },
  {
   "rubric": "Toolbox",
@@ -57962,7 +57967,8 @@
   "date": "2026-12-14",
   "source": "medium:ai-agents",
   "url": "https://medium.com/@deepakjonnadula2406/i-tried-to-break-a-data-safety-tool-on-databricks-heres-what-happened-91e374997e30",
-  "minutes": 9
+  "minutes": 9,
+  "slug": "proverka-bricksentry-na-databricks-682-testa-zashchytnoho-yn"
  },
  {
   "rubric": "Toolbox",
@@ -58034,7 +58040,8 @@
   "date": "2026-12-14",
   "source": "medium:llm",
   "url": "https://medium.com/@suganjan/ai-features-that-cant-invent-numbers-8e96d085562a",
-  "minutes": 7
+  "minutes": 7,
+  "slug": "llm-chytaet-vopros-kod-schytaet-otvet-kak-v-fynansovom-prylo"
  },
  {
   "rubric": "Research Digest",
@@ -58110,7 +58117,8 @@
   "date": "2026-12-14",
   "source": "источник Signal Feed",
   "url": "https://medium.com/@veritaschain/a-statement-of-authorisation-is-not-the-owners-approval-10e8ee4ec62e",
-  "minutes": 8
+  "minutes": 8,
+  "slug": "zaiavlenye-ob-avtoryzatsyy-ne-sohlasye-vladeltsa-razbor-ynts"
  },
  {
   "rubric": "AI Signals",
@@ -58184,7 +58192,8 @@
   "date": "2026-12-14",
   "source": "medium:ai-agents",
   "url": "https://fhattat.medium.com/everyone-can-write-code-now-so-where-is-the-developer-role-heading-2eda04031b35",
-  "minutes": 5
+  "minutes": 5,
+  "slug": "kohda-kod-pyshet-yy-razrabotchyk-prevrashchaetsia-v-forward"
  },
  {
   "rubric": "PKM",
@@ -58258,7 +58267,8 @@
   "date": "2026-12-14",
   "source": "medium:note-taking",
   "url": "https://kurtis-redux.medium.com/notion-vs-obsidian-interoperable-context-5ff23c92ae66",
-  "minutes": 7
+  "minutes": 7,
+  "slug": "interoperable-context-pochemu-obshchyi-kontekst-dlia-yy-besp"
  },
  {
   "rubric": "Toolbox",
@@ -58334,7 +58344,8 @@
   "date": "2026-12-14",
   "source": "src:habr.com",
   "url": "https://habr.com/ru/articles/1119386/",
-  "minutes": 30
+  "minutes": 30,
+  "slug": "llama-cpp-na-odnoi-domashnei-vydeokarte-kak-umestyt-gemma3-1"
  },
  {
   "rubric": "Research Digest",
@@ -58410,7 +58421,8 @@
   "date": "2026-12-14",
   "source": "источник Signal Feed",
   "url": "https://medium.com/@barak.art/i-read-2-091-one-star-reviews-of-ai-photo-apps-here-is-what-actually-goes-wrong-b12107b7976d",
-  "minutes": 3
+  "minutes": 3,
+  "slug": "2091-otzyv-v-1-2-zvezdy-na-ai-fotoprylozhenyia-zhaluiutsia-n"
  },
  {
   "rubric": "AI Signals",
@@ -58482,7 +58494,8 @@
   "date": "2026-12-14",
   "source": "источник Signal Feed",
   "url": "https://medium.com/@Mr_Omri_Bar/the-quiet-compromise-713d1653f8ef",
-  "minutes": 5
+  "minutes": 5,
+  "slug": "tykhyi-kompromyss-pochemu-ubedytelnyi-otvet-yy-meshaet-yskat"
  },
  {
   "rubric": "AI Signals",
@@ -58556,7 +58569,8 @@
   "date": "2026-12-14",
   "source": "источник Signal Feed",
   "url": "https://medium.com/@mithileshgaurihar/what-is-a-meta-harness-bcf31abe2fd6",
-  "minutes": 7
+  "minutes": 7,
+  "slug": "meta-obviazka-meta-harness-sloi-nad-ahentnymy-obviazkamy-kot"
  },
  {
   "rubric": "AI Signals",
@@ -58632,7 +58646,8 @@
   "date": "2026-12-14",
   "source": "medium:ai-agents",
   "url": "https://medium.com/@pranavdixit20/why-ai-coding-agents-need-sandboxes-security-permissions-and-execution-boundaries-d6940b93f8fd",
-  "minutes": 15
+  "minutes": 15,
+  "slug": "pesochnytsa-dlia-yy-ahentov-yzoliatsyia-sekrety-set-y-prynts"
  },
  {
   "rubric": "Toolbox",
@@ -58706,7 +58721,8 @@
   "date": "2026-12-14",
   "source": "medium:ai-agents",
   "url": "https://savezzo.medium.com/why-i-connected-hermes-agent-to-home-assistant-and-why-its-not-to-ask-for-the-bathroom-cd840174f093",
-  "minutes": 5
+  "minutes": 5,
+  "slug": "hermes-agent-v-home-assistant-ne-holosovoi-pomoshchnyk-a-pos"
  },
  {
   "rubric": "Письмо",
@@ -58780,7 +58796,8 @@
   "date": "2026-12-14",
   "source": "источник Signal Feed",
   "url": "https://medium.com/@dydrnsj/writing-is-how-you-stop-being-a-cherry-picker-536afd35e81d",
-  "minutes": 8
+  "minutes": 8,
+  "slug": "pysmo-kak-sposob-perestat-sobyrat-chuzhye-plody-chto-try-ned"
  },
  {
   "rubric": "Research Digest",
@@ -58856,6 +58873,7 @@
   "date": "2026-12-14",
   "source": "medium:llm",
   "url": "https://medium.com/@getopsent/abbiamo-fatto-a-claude-100-domande-di-legge-in-36-risposte-la-legge-era-citata-male-67a969572402",
-  "minutes": 6
+  "minutes": 6,
+  "slug": "haiku-5-5-y-ytalianskoe-pravo-v-36-yz-100-otvetov-zakon-prot"
  }
 ]
