@@ -60454,7 +60454,8 @@
   "date": "2026-12-16",
   "source": "src:habr.com",
   "url": "https://habr.com/ru/companies/hexlet/articles/1120400/",
-  "minutes": 14
+  "minutes": 14,
+  "slug": "kohda-ahentam-stoyt-obshchatsia-na-hiddenbench-komanda-s-dos"
  },
  {
   "rubric": "Research Digest",
@@ -60530,7 +60531,8 @@
   "date": "2026-12-16",
   "source": "источник Signal Feed",
   "url": "https://habr.com/ru/companies/sberbank/articles/1120294/",
-  "minutes": 17
+  "minutes": 17,
+  "slug": "chorus-ot-sberai-ansambl-yz-dvukh-llm-s-sudei-y-router-kotor"
  },
  {
   "rubric": "Model Watch",
@@ -60606,7 +60608,8 @@
   "date": "2026-12-16",
   "source": "источник Signal Feed",
   "url": "https://habr.com/ru/articles/1120586/",
-  "minutes": 7
+  "minutes": 7,
+  "slug": "qwen4-35b-a3b-na-trekh-rtx-3090-644-tps-na-odnoi-karte-1611"
  },
  {
   "rubric": "Research Digest",
@@ -60680,7 +60683,8 @@
   "date": "2026-12-16",
   "source": "medium:llm",
   "url": "https://abhi9720.medium.com/ai-can-write-the-code-but-who-is-engineering-the-system-1802179c8370",
-  "minutes": 6
+  "minutes": 6,
+  "slug": "yy-pyshet-kod-no-kto-proektyruet-systemu-pochemu-ynzhenernai"
  },
  {
   "rubric": "Research Digest",
@@ -60754,7 +60758,8 @@
   "date": "2026-12-16",
   "source": "источник Signal Feed",
   "url": "https://habr.com/ru/articles/1120510/",
-  "minutes": 6
+  "minutes": 6,
+  "slug": "yy-stomatoloh-dlia-planmeca-sehmentator-alhorytm-vyterby-dli"
  },
  {
   "rubric": "Письмо",
@@ -60828,7 +60833,8 @@
   "date": "2026-12-16",
   "source": "src:timdenning.substack.com",
   "url": "https://timdenning.substack.com/p/if-you-have-multiple-interests-do",
-  "minutes": 9
+  "minutes": 9,
+  "slug": "ne-suzhaite-nyshu-a-smeshyvaite-ynteresy-pochemu-myrovozzren"
  },
  {
   "rubric": "Policy Radar",
@@ -60904,7 +60910,8 @@
   "date": "2026-12-16",
   "source": "discover: ссылаются 3 источников",
   "url": "https://warontherocks.com/ais-biggest-impact-on-cyberwarfare-could-go-unnoticed/",
-  "minutes": 15
+  "minutes": 15,
+  "slug": "tykhaia-uhroza-yy-kybervoiny-pochemu-hosudarstva-budut-ne-lo"
  },
  {
   "rubric": "AI Signals",
@@ -60978,6 +60985,7 @@
   "date": "2026-12-16",
   "source": "источник Signal Feed",
   "url": "https://chappyasel.medium.com/heres-how-i-shipped-7-671-prs-last-month-2fc6b8805d07",
-  "minutes": 4
+  "minutes": 4,
+  "slug": "7-671-pr-za-mesiats-kak-razrabotchyk-ubyraet-sebia-yz-tsykla"
  }
 ]
