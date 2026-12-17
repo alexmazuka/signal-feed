@@ -61060,7 +61060,8 @@
   "date": "2026-12-17",
   "source": "medium:automation",
   "url": "https://medium.com/@rodrigofreis/delivery-loops-what-happens-when-the-plan-changes-mid-build-c55281802c75",
-  "minutes": 7
+  "minutes": 7,
+  "slug": "tsykly-postavky-aws-fde-delivery-kit-kak-ahentam-perezhyt-sm"
  },
  {
   "rubric": "Toolbox",
@@ -61134,7 +61135,8 @@
   "date": "2026-12-17",
   "source": "medium:automation",
   "url": "https://medium.com/@cgurani/10-people-50-spreadsheets-how-we-moved-a-sales-team-off-copy-paste-a91d66fed656",
-  "minutes": 4
+  "minutes": 4,
+  "slug": "50-tablyts-na-10-chelovek-kak-otdel-prodazh-ushel-ot-kopypas"
  },
  {
   "rubric": "Research Digest",
@@ -61208,7 +61210,8 @@
   "date": "2026-12-17",
   "source": "medium:ai-agents",
   "url": "https://medium.com/cubig-tech-blog/data-preparation-for-a-clients-ai-project-what-to-do-in-the-first-week-50b97bf64db2",
-  "minutes": 7
+  "minutes": 7,
+  "slug": "pervaia-nedelia-podhotovky-dannykh-dlia-yy-proekta-klyenta-k"
  },
  {
   "rubric": "AI Signals",
@@ -61282,7 +61285,8 @@
   "date": "2026-12-17",
   "source": "medium:ai-agents",
   "url": "https://medium.com/@BrillioGlobal/tokenomics-for-banking-ai-part-6-how-banks-can-bend-the-ai-cost-curve-before-their-competitors-3e5556e98f43",
-  "minutes": 3
+  "minutes": 3,
+  "slug": "platforma-protyv-proektov-kak-banku-udeshevyt-yy-y-ne-nazhyt"
  },
  {
   "rubric": "Research Digest",
@@ -61356,7 +61360,8 @@
   "date": "2026-12-17",
   "source": "medium:prompt-engineering",
   "url": "https://medium.com/@adityapawar1566/i-attacked-my-own-chatbot-270-times-and-it-leaked-even-when-nobody-attacked-afb03becfb69",
-  "minutes": 9
+  "minutes": 9,
+  "slug": "270-atak-na-sobstvennyi-chat-bot-parol-utekaet-dazhe-bez-ata"
  },
  {
   "rubric": "Toolbox",
@@ -61430,7 +61435,8 @@
   "date": "2026-12-17",
   "source": "medium:llm",
   "url": "https://medium.com/@ratnavarma.p/one-timestamp-broke-every-cache-hit-00d05359bab3",
-  "minutes": 4
+  "minutes": 4,
+  "slug": "odyn-taimstamp-v-nachale-prompta-obnuliaet-kesh-kak-poriadok"
  },
  {
   "rubric": "AI Signals",
@@ -61504,7 +61510,8 @@
   "date": "2026-12-17",
   "source": "medium:ai-agents",
   "url": "https://medium.com/@adrianvaren/the-ai-lab-where-agents-outnumber-people-eight-to-one-fd80de87864a",
-  "minutes": 8
+  "minutes": 8,
+  "slug": "vosem-ahentov-na-sotrudnyka-kak-komandy-yy-ahentov-szhymaiut"
  },
  {
   "rubric": "Research Digest",
@@ -61578,7 +61585,8 @@
   "date": "2026-12-17",
   "source": "medium:automation",
   "url": "https://medium.com/@works.gunkirat/the-atm-was-supposed-to-kill-bank-tellers-here-is-what-it-did-instead-53e793435154",
-  "minutes": 7
+  "minutes": 7,
+  "slug": "bankomat-ne-ubyl-kassyra-chto-opyt-atm-hovoryt-o-strakhakh-p"
  },
  {
   "rubric": "AI Signals",
@@ -61654,7 +61662,8 @@
   "date": "2026-12-17",
   "source": "medium:ai-agents",
   "url": "https://sherry-liu.medium.com/beyond-code-review-5-practices-for-shipping-ai-written-code-you-can-trust-44a6924c353d",
-  "minutes": 9
+  "minutes": 9,
+  "slug": "kak-vypuskat-v-prodakshen-kod-napysannyi-yy-piat-praktyk-vme"
  },
  {
   "rubric": "Toolbox",
@@ -61728,7 +61737,8 @@
   "date": "2026-12-17",
   "source": "medium:llm",
   "url": "https://xbsoftware.medium.com/llm-batching-llm-caching-and-ai-model-routing-three-ways-to-reduce-ai-processing-costs-2afa5e5ceb1f",
-  "minutes": 7
+  "minutes": 7,
+  "slug": "try-rychaha-udeshevlenyia-yy-v-prodakshene-batchynh-keshyrov"
  },
  {
   "rubric": "Research Digest",
@@ -61802,7 +61812,8 @@
   "date": "2026-12-17",
   "source": "источник Signal Feed",
   "url": "https://medium.com/@ncrpjtys/your-software-passed-every-test-but-does-it-work-f450723468e0",
-  "minutes": 3
+  "minutes": 3,
+  "slug": "184-zelenykh-testov-y-ny-odnoho-syhnala-kak-odna-zashchyta-m"
  },
  {
   "rubric": "Toolbox",
@@ -61878,7 +61889,8 @@
   "date": "2026-12-17",
   "source": "medium:automation",
   "url": "https://medium.com/@s20950018/my-ai-employee-clocked-in-before-i-asked-it-to-c05ba53e19a6",
-  "minutes": 4
+  "minutes": 4,
+  "slug": "obshchyi-ofys-dlia-yy-ahentov-kak-bot-nachal-rabotu-bez-koma"
  },
  {
   "rubric": "Research Digest",
@@ -61954,7 +61966,8 @@
   "date": "2026-12-17",
   "source": "medium:llm",
   "url": "https://medium.com/@bennygoldstein_48917/brain-splitting-cutting-the-talk-between-machines-in-distributed-llm-inference-over-a-slow-network-5f8bc7749498",
-  "minutes": 15
+  "minutes": 15,
+  "slug": "razrezannaia-model-kak-sokratyt-setevoe-vremia-raspredelenno"
  },
  {
   "rubric": "Research Digest",
@@ -62032,7 +62045,8 @@
   "date": "2026-12-17",
   "source": "источник Signal Feed",
   "url": "https://medium.com/@jaedonmunton/can-two-language-models-pass-facts-without-writing-them-down-8616bb99d926",
-  "minutes": 19
+  "minutes": 19,
+  "slug": "peredacha-faktov-mezhdu-dvumia-modeliamy-bez-teksta-skrytye"
  },
  {
   "rubric": "AI Signals",
@@ -62106,7 +62120,8 @@
   "date": "2026-12-17",
   "source": "источник Signal Feed",
   "url": "https://medium.com/@bytecreo/cheap-ai-api-keys-can-let-a-reseller-read-your-prompts-what-2-million-canary-prompts-found-e24a4850e06c",
-  "minutes": 13
+  "minutes": 13,
+  "slug": "deshevye-kliuchy-k-yy-eksperyment-dragos-s-2-mln-promptov-pr"
  },
  {
   "rubric": "Model Watch",
@@ -62180,7 +62195,8 @@
   "date": "2026-12-17",
   "source": "medium:llm",
   "url": "https://medium.com/@info_20028/defenders-need-ai-they-control-why-open-weight-models-matter-for-cyber-defense-637c347ea492",
-  "minutes": 5
+  "minutes": 5,
+  "slug": "open-weight-modely-v-kyberbezopasnosty-net-otkazov-dannye-vn"
  },
  {
   "rubric": "Toolbox",
@@ -62254,7 +62270,8 @@
   "date": "2026-12-17",
   "source": "discover: ссылаются 2 источников",
   "url": "https://pqc.step.toys/",
-  "minutes": 11
+  "minutes": 11,
+  "slug": "publychnyi-testovyi-acme-tsentr-sertyfykatsyy-smallstep-s-po"
  },
  {
   "rubric": "Время и фокус",
@@ -62330,7 +62347,8 @@
   "date": "2026-12-17",
   "source": "источник Signal Feed",
   "url": "https://medium.com/@heymona/junior-developers-ai-coding-agents-f680687f2666",
-  "minutes": 9
+  "minutes": 9,
+  "slug": "chto-dzhunyoru-osvoyt-do-zapuska-yy-ahentov-dlia-koda-shest"
  },
  {
   "rubric": "Toolbox",
@@ -62406,7 +62424,8 @@
   "date": "2026-12-17",
   "source": "источник Signal Feed",
   "url": "https://syntheticbrew.medium.com/how-to-review-ai-data-privacy-in-a-business-workflow-97384ba3bfae",
-  "minutes": 9
+  "minutes": 9,
+  "slug": "audyt-pryvatnosty-yy-assystenta-kak-prosledyt-put-dannykh-ch"
  },
  {
   "rubric": "Время и фокус",
@@ -62480,7 +62499,8 @@
   "date": "2026-12-17",
   "source": "medium:automation",
   "url": "https://stenzr.medium.com/the-art-of-seeing-work-differently-lessons-from-building-automations-535e7c7c4b10",
-  "minutes": 5
+  "minutes": 5,
+  "slug": "prezhde-chem-avtomatyzyrovat-sem-urokov-o-tom-kak-uvydet-v-r"
  },
  {
   "rubric": "Toolbox",
@@ -62556,7 +62576,8 @@
   "date": "2026-12-17",
   "source": "medium:automation",
   "url": "https://medium.com/neblex-field-notes/python-or-javascript-code-step-choosing-a-language-for-custom-logic-5a90e1aa2361",
-  "minutes": 14
+  "minutes": 14,
+  "slug": "kod-v-avtomatyzatsyy-snachala-proverte-nuzhen-ly-on-potom-vy"
  },
  {
   "rubric": "AI Signals",
@@ -62630,6 +62651,7 @@
   "date": "2026-12-17",
   "source": "medium:llm",
   "url": "https://medium.com/@AnalyticsAtMeta/squeezing-more-from-less-how-we-optimize-gpu-allocation-across-a-heterogeneous-ai-training-fleet-5aa42ea7e5e6",
-  "minutes": 10
+  "minutes": 10,
+  "slug": "meta-raspredeliaet-gpu-mezhdu-modeliamy-kak-portfel-optymyza"
  }
 ]
