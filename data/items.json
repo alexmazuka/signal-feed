@@ -62724,7 +62724,8 @@
   "date": "2026-12-18",
   "source": "medium:prompt-engineering",
   "url": "https://medium.com/@marlen_10037/stop-asking-ai-for-advice-ask-it-for-finished-work-1426ebc512c8",
-  "minutes": 4
+  "minutes": 4,
+  "slug": "prosyte-u-yy-hotovuiu-rabotu-a-ne-sovet-kak-tymlyd-seo-ahent"
  },
  {
   "rubric": "AI Signals",
@@ -62798,7 +62799,8 @@
   "date": "2026-12-18",
   "source": "medium:ai-agents",
   "url": "https://medium.com/shopback-tech-blog/sign-up-from-inside-an-ai-agent-chat-with-every-risk-check-on-7a727d658bc1",
-  "minutes": 8
+  "minutes": 8,
+  "slug": "rehystratsyia-vnutry-chata-s-yy-ahentom-kak-shopback-vstroyl"
  },
  {
   "rubric": "AI Signals",
@@ -62874,7 +62876,8 @@
   "date": "2026-12-18",
   "source": "medium:llm",
   "url": "https://medium.com/@prasannadara2004/i-let-hindsights-decision-model-judge-and-the-llm-write-787b6192fa31",
-  "minutes": 5
+  "minutes": 5,
+  "slug": "verdykt-otdelno-tekst-otdelno-kak-ci-ahent-pipelinemind-vyne"
  },
  {
   "rubric": "Toolbox",
@@ -62948,7 +62951,8 @@
   "date": "2026-12-18",
   "source": "src:tproger.ru",
   "url": "https://tproger.ru/articles/kak-my-za-poldnya-sobrali-prototip-otchyota-v-bpmsoft-s-pomoshhyu-ii",
-  "minutes": 5
+  "minutes": 5,
+  "slug": "prototyp-otcheta-v-bpmsoft-za-poldnia-s-yy-chto-slomalos-pry"
  },
  {
   "rubric": "AI Signals",
@@ -63020,7 +63024,8 @@
   "date": "2026-12-18",
   "source": "medium:ai-agents",
   "url": "https://medium.com/@pithomlabs/why-the-future-of-ai-work-isnt-smarter-agents-it-s-a-better-memory-of-what-they-did-5d8d201ebff7",
-  "minutes": 7
+  "minutes": 7,
+  "slug": "zhurnal-vmesto-chata-pochemu-ahentam-nuzhna-neyzmeniaemaia-z"
  },
  {
   "rubric": "AI Signals",
@@ -63094,7 +63099,8 @@
   "date": "2026-12-18",
   "source": "medium:ai-agents",
   "url": "https://medium.com/@mypoohut/the-checkpoint-is-the-product-how-to-let-ai-agents-work-without-losing-control-a9fc32b9b448",
-  "minutes": 6
+  "minutes": 6,
+  "slug": "kontrolnaia-tochka-kak-produkt-kak-vydavat-yy-ahentam-rabotu"
  },
  {
   "rubric": "AI Signals",
@@ -63170,7 +63176,8 @@
   "date": "2026-12-18",
   "source": "medium:ai-agents",
   "url": "https://medium.com/waits-on-ai-cybersecurity/interim-series-on-the-operational-expansion-of-agentic-ai-part-1-a45dc52881ab",
-  "minutes": 15
+  "minutes": 15,
+  "slug": "ahenty-kotorye-rabotaiut-chasamy-pochemu-razovoi-proverky-pr"
  },
  {
   "rubric": "Toolbox",
@@ -63244,7 +63251,8 @@
   "date": "2026-12-18",
   "source": "источник Signal Feed",
   "url": "https://marcusykim.medium.com/batch-the-fix-verify-one-by-one-34a5609e6bcd",
-  "minutes": 10
+  "minutes": 10,
+  "slug": "naznachat-yspravlenyia-pachkoi-proveriat-po-odnomu-zhurnal-d"
  },
  {
   "rubric": "Research Digest",
@@ -63318,7 +63326,8 @@
   "date": "2026-12-18",
   "source": "источник Signal Feed",
   "url": "https://habr.com/ru/articles/1121346/",
-  "minutes": 7
+  "minutes": 7,
+  "slug": "pochemu-llm-vsehda-budut-halliutsynyrovat-dve-prychyny-raskh"
  },
  {
   "rubric": "Policy Radar",
@@ -63394,7 +63403,8 @@
   "date": "2026-12-18",
   "source": "источник Signal Feed",
   "url": "https://habr.com/ru/articles/1121388/",
-  "minutes": 14
+  "minutes": 14,
+  "slug": "avyto-modely-ponymaiut-kontekst-a-prodavtsu-ne-nazyvaiut-za"
  },
  {
   "rubric": "Время и фокус",
@@ -63468,7 +63478,8 @@
   "date": "2026-12-18",
   "source": "medium:time-management",
   "url": "https://colravjeetsingh.medium.com/stop-saying-yes-to-everything-4c6d4df3ebb8",
-  "minutes": 4
+  "minutes": 4,
+  "slug": "odna-tsel-vmesto-vechnoho-da-armeiskyi-sposob-razobrat-predn"
  },
  {
   "rubric": "Toolbox",
@@ -63542,7 +63553,8 @@
   "date": "2026-12-18",
   "source": "medium:ai-agents",
   "url": "https://rishabhsri735.medium.com/frontend-isnt-dying-it-s-moving-to-ai-agents-d50778aef86f",
-  "minutes": 3
+  "minutes": 3,
+  "slug": "frontend-ukhodyt-k-yy-ahentam-piat-protokolov-kotorye-nuzhno"
  },
  {
   "rubric": "Policy Radar",
@@ -63618,6 +63630,7 @@
   "date": "2026-12-18",
   "source": "feed:substack:unknown",
   "url": "https://boydinstitute.org/p/request-for-sprints",
-  "minutes": 8
+  "minutes": 8,
+  "slug": "28-polytycheskykh-zadach-dlia-epokhy-yy-y-robotov-spysok-tem"
  }
 ]
