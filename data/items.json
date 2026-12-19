@@ -63707,7 +63707,8 @@
   "date": "2026-12-19",
   "source": "источник Signal Feed",
   "url": "https://medium.com/who-owns-the-call/the-handoff-part-4-good-manners-missing-locks-44969ab27d6f",
-  "minutes": 11
+  "minutes": 11,
+  "slug": "vezhlyvost-ne-zamok-try-dvery-dlia-yy-ahenta-y-hde-na-samom"
  },
  {
   "rubric": "AI Signals",
@@ -63781,7 +63782,8 @@
   "date": "2026-12-19",
   "source": "medium:automation",
   "url": "https://medium.com/@desertcode/i-let-ai-agents-run-my-side-projects-heres-what-broke-43333a54ebbb",
-  "minutes": 6
+  "minutes": 6,
+  "slug": "piat-polomok-yy-ahentov-v-said-proektakh-y-piat-pryvychek-ko"
  },
  {
   "rubric": "AI Signals",
@@ -63857,7 +63859,8 @@
   "date": "2026-12-19",
   "source": "источник Signal Feed",
   "url": "https://eng-zakaria.medium.com/waffy-a-support-agent-that-cant-go-rogue-3ef058cf73c1",
-  "minutes": 7
+  "minutes": 7,
+  "slug": "waffy-kak-sdelat-ahenta-podderzhky-kotoryi-ne-vyidet-yz-pod"
  },
  {
   "rubric": "AI Signals",
@@ -63933,7 +63936,8 @@
   "date": "2026-12-19",
   "source": "medium:llm",
   "url": "https://medium.com/@basharraed/i-gave-claude-code-a-second-brain-443cfb89f4b5",
-  "minutes": 14
+  "minutes": 14,
+  "slug": "vtoraia-pamiat-dlia-claude-code-obsidian-obychnyi-markdown-y"
  },
  {
   "rubric": "Toolbox",
@@ -64009,7 +64013,8 @@
   "date": "2026-12-19",
   "source": "medium:llm",
   "url": "https://medium.com/@rizkirakasiwi09/i-built-a-simple-customer-support-ai-agent-in-rust-five-test-questions-found-two-bugs-b765106ebae7",
-  "minutes": 10
+  "minutes": 10,
+  "slug": "ahent-podderzhky-na-rust-piat-testovykh-voprosov-nashly-dva"
  },
  {
   "rubric": "Toolbox",
@@ -64085,7 +64090,8 @@
   "date": "2026-12-19",
   "source": "источник Signal Feed",
   "url": "https://medium.com/@asuraxshadow/how-to-automate-email-triage-with-a-60-line-python-script-221df46025ee",
-  "minutes": 11
+  "minutes": 11,
+  "slug": "razbor-pochty-lokalnoi-modeliu-60-strok-python-read-only-ima"
  },
  {
   "rubric": "Model Watch",
@@ -64161,7 +64167,8 @@
   "date": "2026-12-19",
   "source": "medium:llm",
   "url": "https://medium.com/@kaleemullahyounas123/decision-models-are-here-what-gemini-decision-2-and-nemotron-3-5-105cbc08fe12",
-  "minutes": 9
+  "minutes": 9,
+  "slug": "modely-reshately-chto-gemini-decision-2-y-nemotron-3-5-decis"
  },
  {
   "rubric": "Model Watch",
@@ -64235,7 +64242,8 @@
   "date": "2026-12-19",
   "source": "medium:ai-agents",
   "url": "https://medium.com/@info.booststash/gpt-6-3-astra-picked-a-niche-built-the-app-and-shot-the-launch-video-heres-what-held-up-02a8683edfed",
-  "minutes": 4
+  "minutes": 4,
+  "slug": "gpt-6-3-astra-za-odnu-frazu-vybrala-nyshu-sobrala-ios-pryloz"
  },
  {
   "rubric": "Model Watch",
@@ -64309,7 +64317,8 @@
   "date": "2026-12-19",
   "source": "medium:ai-agents",
   "url": "https://medium.com/@info.booststash/can-gpt-6-3-astra-design-a-website-that-doesnt-look-ai-made-four-tests-one-surprise-ed93507e9acf",
-  "minutes": 4
+  "minutes": 4,
+  "slug": "gpt-6-3-astra-v-veb-dyzaine-berezhnyi-redyzain-bystrye-sbork"
  },
  {
   "rubric": "Research Digest",
@@ -64383,7 +64392,8 @@
   "date": "2026-12-19",
   "source": "ZN.ua",
   "url": "https://zn.ua/ukr/TECHNOLOGIES/the-economist-jakim-bude-zhittja-ljudej-jakshcho-shi-zabere-vsju-robotu.html",
-  "minutes": 4
+  "minutes": 4,
+  "slug": "myr-posle-raboty-katar-y-san-frantsysko-kak-dve-modely-zhyzn"
  },
  {
   "rubric": "AI Signals",
@@ -64461,7 +64471,8 @@
   "date": "2026-12-19",
   "source": "medium:automation",
   "url": "https://medium.com/codino-pl/what-does-it-really-cost-to-run-ai-whats-easy-to-miss-before-you-build-05b91917d994",
-  "minutes": 11
+  "minutes": 11,
+  "slug": "polnaia-stoymost-yy-avtomatyzatsyy-zakazov-chto-ne-popadaet"
  },
  {
   "rubric": "Research Digest",
@@ -64535,6 +64546,7 @@
   "date": "2026-12-19",
   "source": "censorzero: реєстр Нацради R40-06493 · domain_guess",
   "url": "https://pravdatutnews.com/tehnologiyi/2026/12/18/90184-chatgpt-mozhe-vbyvaty-vashu-kreatyvnist-doslidzhennya-pokazalo",
-  "minutes": 12
+  "minutes": 12,
+  "slug": "chatbot-kak-soavtor-yssledovanyia-o-tom-kak-chatgpt-snyzhaet"
  }
 ]
