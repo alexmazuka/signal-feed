@@ -64623,7 +64623,8 @@
   "date": "2026-12-20",
   "source": "medium:automation",
   "url": "https://medium.com/@sagarsamy/why-buying-an-ai-agent-is-easier-than-giving-it-a-job-844b7ea30f36",
-  "minutes": 8
+  "minutes": 8,
+  "slug": "ahenta-kupyt-lehko-trudno-dat-emu-rabotu-kak-napysat-dolzhno"
  },
  {
   "rubric": "AI Signals",
@@ -64697,7 +64698,8 @@
   "date": "2026-12-20",
   "source": "источник Signal Feed",
   "url": "https://medium.com/@spacholski99/where-a-human-still-reads-the-code-when-agents-write-the-prs-c4ecc03016a1",
-  "minutes": 4
+  "minutes": 4,
+  "slug": "kohda-ahenty-pyshut-pr-chelovek-chytaet-kod-tolko-tam-hde-os"
  },
  {
   "rubric": "AI Signals",
@@ -64771,7 +64773,8 @@
   "date": "2026-12-20",
   "source": "источник Signal Feed",
   "url": "https://mohammedbrueckner.medium.com/your-ai-intern-can-run-1-000-jobs-a-day-90a4aa21bee6",
-  "minutes": 5
+  "minutes": 5,
+  "slug": "ai-stazher-na-1000-zadach-v-den-skolko-raboty-po-prezhnemu-o"
  },
  {
   "rubric": "AI Signals",
@@ -64845,7 +64848,8 @@
   "date": "2026-12-20",
   "source": "источник Signal Feed",
   "url": "https://medium.com/@aiguchi/351-7-hours-a-week-what-my-ai-agents-actually-did-including-the-failures-bc88c2336d48",
-  "minutes": 5
+  "minutes": 5,
+  "slug": "351-7-ahent-chasa-za-nedeliu-try-sboia-parallelnykh-ahentov"
  },
  {
   "rubric": "AI Signals",
@@ -64919,7 +64923,8 @@
   "date": "2026-12-20",
   "source": "источник Signal Feed",
   "url": "https://brinvik.medium.com/ai-sales-agents-on-one-crm-the-four-sentences-that-saved-the-discount-dc87da5d9f0a",
-  "minutes": 6
+  "minutes": 6,
+  "slug": "neskolko-yy-ahentov-na-odnoi-crm-chetyre-predlozhenyia-v-yns"
  },
  {
   "rubric": "AI Signals",
@@ -64993,7 +64998,8 @@
   "date": "2026-12-20",
   "source": "medium:artificial-intelligence",
   "url": "https://medium.com/@j.devaraj/the-agent-passed-its-evals-what-happens-next-9a710099301b",
-  "minutes": 16
+  "minutes": 16,
+  "slug": "ahent-proshel-otsenku-kak-prevratyt-rezultat-eval-v-reshenye"
  },
  {
   "rubric": "Research Digest",
@@ -65065,7 +65071,8 @@
   "date": "2026-12-20",
   "source": "medium:llm",
   "url": "https://medium.com/@recogna/tokeniza%C3%A7%C3%A3o-por-que-a-mesma-frase-pode-ter-custos-diferentes-em-portugu%C3%AAs-e-ingl%C3%AAs-4e1ddef1e67f",
-  "minutes": 26
+  "minutes": 26,
+  "slug": "naloh-na-tokenyzator-skolko-lyshnykh-tokenov-stoyt-portuhals"
  },
  {
   "rubric": "Research Digest",
@@ -65139,7 +65146,8 @@
   "date": "2026-12-20",
   "source": "medium:llm",
   "url": "https://medium.com/@aguirredalai6/the-judge-said-mitigated-your-llm-red-team-scores-may-depend-on-the-row-label-not-the-damage-20181608310e",
-  "minutes": 8
+  "minutes": 8,
+  "slug": "sudia-skazal-mitigated-otsenky-llm-redtymynha-zavysiat-ot-me"
  },
  {
   "rubric": "AI Signals",
@@ -65213,7 +65221,8 @@
   "date": "2026-12-20",
   "source": "medium:ai-agents",
   "url": "https://medium.com/@sambuild/anthropic-just-changed-how-we-should-build-ai-agents-stop-building-agents-start-building-skills-29195b21f5bd",
-  "minutes": 14
+  "minutes": 14,
+  "slug": "ne-ahenty-a-navyky-kak-anthropic-predlahaet-upakovyvat-ekspe"
  },
  {
   "rubric": "Toolbox",
@@ -65289,7 +65298,8 @@
   "date": "2026-12-20",
   "source": "medium:artificial-intelligence",
   "url": "https://medium.com/@pvivek4/agent-skills-explained-teach-your-ai-coding-assistant-how-your-team-works-0b810e7af4bf",
-  "minutes": 5
+  "minutes": 5,
+  "slug": "agent-skills-kak-odyn-korotkyi-fail-yzbavliaet-ot-povtoriaiu"
  },
  {
   "rubric": "Toolbox",
@@ -65363,7 +65373,8 @@
   "date": "2026-12-20",
   "source": "medium:llm",
   "url": "https://medium.com/@palaktyagi29/what-is-mcp-the-tech-behind-connectors-explained-two-ways-cdcd37c2ecc8",
-  "minutes": 8
+  "minutes": 8,
+  "slug": "mcp-prostymy-slovamy-y-dlia-razrabotchykov-kak-ustroeny-konn"
  },
  {
   "rubric": "AI Signals",
@@ -65437,7 +65448,8 @@
   "date": "2026-12-20",
   "source": "medium:ai-agents",
   "url": "https://medium.com/@kanurimohan1234/how-i-built-consent-first-personal-memory-on-hindsight-b403b9fe63b3",
-  "minutes": 4
+  "minutes": 4,
+  "slug": "personalnaia-pamiat-assystenta-s-sohlasyem-polzovatelia-piat"
  },
  {
   "rubric": "Toolbox",
@@ -65511,7 +65523,8 @@
   "date": "2026-12-20",
   "source": "источник Signal Feed",
   "url": "https://medium.com/@kanurimohan1234/how-i-built-consent-first-personal-memory-on-hindsight-b403b9fe63b3",
-  "minutes": 4
+  "minutes": 4,
+  "slug": "pryvatnaia-personalnaia-pamiat-assystenta-na-hindsight-ydent"
  },
  {
   "rubric": "AI Signals",
@@ -65587,7 +65600,8 @@
   "date": "2026-12-20",
   "source": "medium:automation",
   "url": "https://medium.com/@firozansar/before-you-hand-your-inbox-to-an-ai-agent-ask-a-roman-merchant-9bd6051f11fa",
-  "minutes": 6
+  "minutes": 6,
+  "slug": "rymskyi-torhovets-dyspetcher-1983-hoda-y-upravliaiushchyi-ym"
  },
  {
   "rubric": "AI Signals",
@@ -65661,7 +65675,8 @@
   "date": "2026-12-20",
   "source": "источник Signal Feed",
   "url": "https://medium.com/@pvrkarthik123/when-ai-gets-unlimited-access-the-8-47-lakh-lesson-in-controlled-autonomy-57ad28e3eaaf",
-  "minutes": 6
+  "minutes": 6,
+  "slug": "upravliaemaia-avtonomyia-yy-ahentov-trekhtsvetnaia-skhema-do"
  },
  {
   "rubric": "Toolbox",
@@ -65737,7 +65752,8 @@
   "date": "2026-12-20",
   "source": "источник Signal Feed",
   "url": "https://medium.com/@arindamupadhyay2002/authorizing-ai-agents-part-2-wiring-it-up-91771f405096",
-  "minutes": 17
+  "minutes": 17,
+  "slug": "kak-avtoryzovat-yy-ahenta-cherez-mcp-server-vkhod-polzovatel"
  },
  {
   "rubric": "AI Signals",
@@ -65815,7 +65831,8 @@
   "date": "2026-12-20",
   "source": "medium:llm",
   "url": "https://medium.com/@isasyr/a2a-ve-mcp-protokolleri-ile-ai-entegrasyonu-tek-llmden-g%C3%BCvenli-multi-agent-mimarisine-be1851d5707f",
-  "minutes": 11
+  "minutes": 11,
+  "slug": "ot-odnoho-llm-k-zashchyshchennoi-multyahentnoi-systeme-kak-d"
  },
  {
   "rubric": "Model Watch",
@@ -65889,7 +65906,8 @@
   "date": "2026-12-20",
   "source": "medium:llm",
   "url": "https://medium.com/@Matthew.Hsu/picking-a-reasoning-level-for-gpt-6-3-24ae52ae8fa1",
-  "minutes": 5
+  "minutes": 5,
+  "slug": "gpt-6-3-astra-pochemu-high-vyhodnee-max-dlia-povsednevnoho-k"
  },
  {
   "rubric": "Toolbox",
@@ -65965,7 +65983,8 @@
   "date": "2026-12-20",
   "source": "medium:llm",
   "url": "https://medium.com/@hummet.belli/bir-c%C3%BCmleden-%C3%A7al%C4%B1%C5%9Fan-otomasyona-prompt-based-automation-nas%C4%B1l-tasarlan%C4%B1r-4a36357545cf",
-  "minutes": 4
+  "minutes": 4,
+  "slug": "ot-odnoi-frazy-k-rabotaiushchei-avtomatyzatsyy-kak-sproektyr"
  },
  {
   "rubric": "Research Digest",
@@ -66039,7 +66058,8 @@
   "date": "2026-12-20",
   "source": "medium:ai-agents",
   "url": "https://medium.com/@baykustosuntr/divan-multi-agent-orkestras%C4%B1-6f3310d9937a",
-  "minutes": 12
+  "minutes": 12,
+  "slug": "divan-odna-27b-model-v-trekh-roliakh-sporyt-sama-s-soboi-y-d"
  },
  {
   "rubric": "Research Digest",
@@ -66113,7 +66133,8 @@
   "date": "2026-12-20",
   "source": "medium:llm",
   "url": "https://tugbabrgl.medium.com/i%CC%87ki-yapay-zekay%C4%B1-konu%C5%9Fturdum-biri-kand%C4%B1rmaya-%C3%A7al%C4%B1%C5%9Ft%C4%B1-di%C4%9Feri-yakalamaya-288fbacd4760",
-  "minutes": 6
+  "minutes": 6,
+  "slug": "zashchyta-ot-prompt-injection-otsekaet-prykazy-no-ne-lozhnye"
  },
  {
   "rubric": "PKM",
@@ -66185,7 +66206,8 @@
   "date": "2026-12-20",
   "source": "medium:note-taking",
   "url": "https://medium.com/blackops-center/your-agent-now-asks-which-brain-a-note-belongs-in-29568b593cc3",
-  "minutes": 3
+  "minutes": 3,
+  "slug": "ahent-sprashyvaet-a-ne-hadaet-kak-blackops-raskladyvaet-zame"
  },
  {
   "rubric": "Письмо",
@@ -66259,7 +66281,8 @@
   "date": "2026-12-20",
   "source": "источник Signal Feed",
   "url": "https://medium.com/@nichishacho/my-first-paid-post-was-opened-19-times-and-sold-zero-is-the-problem-the-post-or-the-door-4f47cd6ba19d",
-  "minutes": 6
+  "minutes": 6,
+  "slug": "19-otkrytyi-y-nol-prodazh-kak-otdelyt-ne-kupyly-ot-ne-smohly"
  },
  {
   "rubric": "Policy Radar",
@@ -66331,7 +66354,8 @@
   "date": "2026-12-20",
   "source": "GDELT",
   "url": "https://www.brisbanetimes.com.au/technology/we-fear-ai-will-go-rogue-but-humans-are-the-real-problem-20261220-p61na6.html",
-  "minutes": 5
+  "minutes": 5,
+  "slug": "boiatsia-nado-ne-vosstavsheho-yy-a-liudei-khakery-moshennyky"
  },
  {
   "rubric": "Policy Radar",
@@ -66407,6 +66431,7 @@
   "date": "2026-12-20",
   "source": "источник Signal Feed",
   "url": "https://medium.com/@WaGam_T/regulation-should-not-be-an-afterthought-in-product-design-a20df2397bdf",
-  "minutes": 9
+  "minutes": 9,
+  "slug": "komplaens-na-etape-dyzaina-pochemu-fyntekh-produkt-nelzia-ot"
  }
 ]
