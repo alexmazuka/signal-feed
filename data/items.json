@@ -66504,7 +66504,8 @@
   "date": "2026-12-21",
   "source": "источник Signal Feed",
   "url": "https://medium.com/@s20950018/four-ai-agents-tried-to-copy-and-paste-b066d125d9fa",
-  "minutes": 4
+  "minutes": 4,
+  "slug": "chetyre-yy-ahenta-y-odna-vstavka-teksta-pochemu-avtomatyzats"
  },
  {
   "rubric": "AI Signals",
@@ -66578,7 +66579,8 @@
   "date": "2026-12-21",
   "source": "источник Signal Feed",
   "url": "https://medium.com/@Soul_/i-gave-an-ai-agent-control-over-mitre-caldera-heres-what-happened-f5a8c94ab43a",
-  "minutes": 8
+  "minutes": 8,
+  "slug": "redgate-mcp-server-kotoryi-daet-yy-assystentu-upravliat-mitr"
  },
  {
   "rubric": "Model Watch",
@@ -66654,7 +66656,8 @@
   "date": "2026-12-21",
   "source": "medium:llm",
   "url": "https://medium.com/@inferencekey/let-the-voice-agent-listen-and-act-keep-the-arithmetic-in-code-7f1d0b1d10cf",
-  "minutes": 5
+  "minutes": 5,
+  "slug": "holosovoi-ahent-sov-omni-1-mini-slushaet-y-vybyraet-deistvyi"
  },
  {
   "rubric": "Research Digest",
@@ -66728,7 +66731,8 @@
   "date": "2026-12-21",
   "source": "источник Signal Feed",
   "url": "https://eng-zakaria.medium.com/retrieval-hit-rate-isnt-answer-accuracy-measuring-a-bilingual-arabic-english-rag-68732ac08a0f",
-  "minutes": 7
+  "minutes": 7,
+  "slug": "hit-rate-87-8-protyv-28-4-tochnosty-pochemu-metryka-poyska-n"
  },
  {
   "rubric": "AI Signals",
@@ -66802,7 +66806,8 @@
   "date": "2026-12-21",
   "source": "medium:llm",
   "url": "https://subashpalvel.medium.com/corrective-rag-crag-how-to-stop-silent-retrieval-failures-before-they-reach-your-llm-c46ffb44c7c0",
-  "minutes": 5
+  "minutes": 5,
+  "slug": "corrective-rag-kak-trekhzonnyi-otsenshchyk-relevantnosty-ne"
  },
  {
   "rubric": "Время и фокус",
@@ -66876,7 +66881,8 @@
   "date": "2026-12-21",
   "source": "medium:time-management",
   "url": "https://medium.com/@naengsustudio/stop-building-complex-second-brains-the-1-page-2027-weekly-os-that-survives-february-eb8095a0e026",
-  "minutes": 10
+  "minutes": 10,
+  "slug": "rabochyi-stol-vmesto-byblyoteky-nedelnaia-os-na-odnoi-strany"
  },
  {
   "rubric": "PKM",
@@ -66952,7 +66958,8 @@
   "date": "2026-12-21",
   "source": "medium:note-taking",
   "url": "https://medium.com/@MahdiBadjelmane/dont-build-a-second-brain-build-a-digital-brain-instead-8f6fa10856eb",
-  "minutes": 5
+  "minutes": 5,
+  "slug": "tsyfrovoi-mozh-vmesto-vtoroho-mozha-papka-s-tekstovymy-faila"
  },
  {
   "rubric": "PKM",
@@ -67026,7 +67033,8 @@
   "date": "2026-12-21",
   "source": "medium:note-taking",
   "url": "https://medium.com/@mohammadzeyaahmad/dont-rebuild-your-note-taking-system-for-2027-run-this-20-minute-check-first-7fbfda9cd3b5",
-  "minutes": 5
+  "minutes": 5,
+  "slug": "ne-perestrayvaite-systemu-zametok-k-2027-hodu-20-mynutnaia-p"
  },
  {
   "rubric": "Время и фокус",
@@ -67102,7 +67110,8 @@
   "date": "2026-12-21",
   "source": "Cloudflare: сайт не собирается, путь через TG | Українська правда",
   "url": "https://www.pravda.com.ua/news/2026/12/20/8068586/",
-  "minutes": 4
+  "minutes": 4,
+  "slug": "sekonomlennyi-yy-chas-komu-on-dostanetsia-cheloveku-yly-novo"
  },
  {
   "rubric": "AI Signals",
@@ -67178,7 +67187,8 @@
   "date": "2026-12-21",
   "source": "medium:automation",
   "url": "https://medium.com/ai-ai-oh/what-happens-when-we-fire-the-humans-308d9f89c7c8",
-  "minutes": 14
+  "minutes": 14,
+  "slug": "uvolyt-tekh-kto-zamechaet-oshybky-yy-ot-prohnozov-pohody-do"
  },
  {
   "rubric": "Время и фокус",
@@ -67254,7 +67264,8 @@
   "date": "2026-12-21",
   "source": "medium:automation",
   "url": "https://medium.com/@asm-goa/rt-03-when-work-disappears-but-responsibility-remains-c6e09b8d3a4c",
-  "minutes": 6
+  "minutes": 6,
+  "slug": "avtomatyzatsyia-otniala-zadachu-no-ne-obiazannost-pochemu-se"
  },
  {
   "rubric": "AI Signals",
@@ -67328,7 +67339,8 @@
   "date": "2026-12-21",
   "source": "medium:llm",
   "url": "https://medium.com/@vijaymayank736/the-bottleneck-keeps-moving-outward-95bd653b7d44",
-  "minutes": 7
+  "minutes": 7,
+  "slug": "uzkoe-mesto-ukhodyt-naruzhu-ot-prompta-k-kontekstu-y-obviazk"
  },
  {
   "rubric": "Toolbox",
@@ -67404,7 +67416,8 @@
   "date": "2026-12-21",
   "source": "medium:llm",
   "url": "https://osmexo.medium.com/stop-sending-every-log-line-to-your-most-expensive-model-bd64f103cafc",
-  "minutes": 15
+  "minutes": 15,
+  "slug": "lohy-dlia-llm-snachala-szhat-potom-deshevaia-model-sortyruet"
  },
  {
   "rubric": "Toolbox",
@@ -67476,7 +67489,8 @@
   "date": "2026-12-21",
   "source": "medium:llm",
   "url": "https://medium.com/@yiyi1014850836/how-i-evaluate-an-ai-api-gateway-before-putting-it-in-production-b0b7fbbea344",
-  "minutes": 4
+  "minutes": 4,
+  "slug": "shest-proverok-ai-shliuza-pered-zapuskom-v-prodakshen-chek-l"
  },
  {
   "rubric": "Research Digest",
@@ -67550,7 +67564,8 @@
   "date": "2026-12-21",
   "source": "medium:llm",
   "url": "https://medium.com/@cls16/i-tested-a-small-local-ai-model-five-times-a-poem-got-past-my-safety-check-43d8ca5a94e5",
-  "minutes": 5
+  "minutes": 5,
+  "slug": "qwen2-5-3b-za-piat-raundov-summaryzatsyia-khorosha-no-stykho"
  },
  {
   "rubric": "AI Signals",
@@ -67624,7 +67639,8 @@
   "date": "2026-12-21",
   "source": "medium:prompt-engineering",
   "url": "https://medium.com/a2zai-ai-systems-brief/my-ai-agent-got-the-number-right-and-breakfast-wrong-0ac1afca5889",
-  "minutes": 4
+  "minutes": 4,
+  "slug": "ahent-otvetyl-natoshchak-khotia-patsyent-zavtrakal-kak-ureza"
  },
  {
   "rubric": "AI Signals",
@@ -67700,7 +67716,8 @@
   "date": "2026-12-21",
   "source": "источник Signal Feed",
   "url": "https://medium.com/@AtomesusLabs/your-ai-agent-is-paying-for-tokens-it-doesnt-need-27b340f070e5",
-  "minutes": 5
+  "minutes": 5,
+  "slug": "shest-pravyl-ekonomyy-tokenov-v-yy-ahentakh-szhymat-vyvod-yn"
  },
  {
   "rubric": "Toolbox",
@@ -67776,7 +67793,8 @@
   "date": "2026-12-21",
   "source": "источник Signal Feed",
   "url": "https://thush97.medium.com/before-you-prompt-seven-decisions-your-ai-builder-will-make-for-you-silently-9309e2dab6cc",
-  "minutes": 17
+  "minutes": 17,
+  "slug": "sem-arkhytekturnykh-reshenyi-kotorye-yy-konstruktor-prylozhe"
  },
  {
   "rubric": "Toolbox",
@@ -67850,7 +67868,8 @@
   "date": "2026-12-21",
   "source": "medium:llm",
   "url": "https://medium.com/@testershub/ai-chatbot-testing-12-checks-to-run-before-real-users-do-27da0aa472fe",
-  "minutes": 4
+  "minutes": 4,
+  "slug": "chat-bot-pered-zapuskom-12-proverok-dyaloha-otkazov-bezopasn"
  },
  {
   "rubric": "Policy Radar",
@@ -67926,7 +67945,8 @@
   "date": "2026-12-21",
   "source": "medium:ai-agents",
   "url": "https://medium.com/@kamalsilva/claude-skills-security-6-checks-before-you-enable-skills-over-mcp-c46f36494714",
-  "minutes": 6
+  "minutes": 6,
+  "slug": "skills-cherez-mcp-shest-proverok-bezopasnosty-do-vkliuchenyi"
  },
  {
   "rubric": "AI Signals",
@@ -68006,6 +68026,7 @@
   "date": "2026-12-21",
   "source": "источник Signal Feed",
   "url": "https://medium.com/@shabanakhanum/host-specialists-a-hub-and-spoke-pattern-for-autonomous-agents-on-aws-bedrock-e0d063de4a72",
-  "minutes": 20
+  "minutes": 20,
+  "slug": "khost-y-spetsyalysty-kak-sobrat-upravliaemuiu-multyahentnuiu"
  }
 ]
