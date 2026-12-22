@@ -68103,7 +68103,8 @@
   "date": "2026-12-22",
   "source": "источник Signal Feed",
   "url": "https://habr.com/ru/companies/yadro/articles/1120852/",
-  "minutes": 20
+  "minutes": 20,
+  "slug": "hyhyena-raboty-s-yy-ahentom-pesochnytsa-sekrety-y-proverka-r"
  },
  {
   "rubric": "Research Digest",
@@ -68179,7 +68180,8 @@
   "date": "2026-12-22",
   "source": "medium:llm",
   "url": "https://alexander-lukashov.medium.com/where-should-an-ai-agents-memory-live-4e0231610c65",
-  "minutes": 7
+  "minutes": 7,
+  "slug": "hde-khranyt-pamiat-yy-ahenta-chto-pokazaly-yssledovanyia-y-z"
  },
  {
   "rubric": "Toolbox",
@@ -68255,7 +68257,8 @@
   "date": "2026-12-22",
   "source": "источник Signal Feed",
   "url": "https://stackoverflow.blog/2026/12/21/so-your-agent-is-testing-its-own-assumptions/",
-  "minutes": 8
+  "minutes": 8,
+  "slug": "pokrytye-bez-zashchyty-pochemu-testy-napysannye-toi-zhe-mode"
  },
  {
   "rubric": "Policy Radar",
@@ -68329,7 +68332,8 @@
   "date": "2026-12-22",
   "source": "censorzero: реєстр Нацради R40-07414 · email_domain",
   "url": "https://mezha.net/ua/news/mezha-2624c6e9ea15a0f28b12a21a_shi_vitisnyaie_pochatkovi/",
-  "minutes": 3
+  "minutes": 3,
+  "slug": "shkoly-ne-vstyhaiut-za-rynkom-chomu-dostupu-do-shi-malo-a-ie"
  },
  {
   "rubric": "Toolbox",
@@ -68403,7 +68407,8 @@
   "date": "2026-12-22",
   "source": "источник Signal Feed",
   "url": "https://habr.com/ru/articles/1123154/",
-  "minutes": 7
+  "minutes": 7,
+  "slug": "holosovoi-vvod-dlia-yy-ahenta-lokalnyi-hex-slepoi-test-model"
  },
  {
   "rubric": "Toolbox",
@@ -68479,6 +68484,7 @@
   "date": "2026-12-22",
   "source": "src:habr.com",
   "url": "https://habr.com/ru/companies/garage8/articles/1122874/",
-  "minutes": 10
+  "minutes": 10,
+  "slug": "95-mobylnykh-avtotestov-s-claude-code-y-maestro-kak-lovyly-z"
  }
 ]
