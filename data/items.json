@@ -68561,7 +68561,8 @@
   "date": "2026-12-23",
   "source": "источник Signal Feed",
   "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
-  "minutes": 145
+  "minutes": 145,
+  "slug": "detektor-pangram-y-1-yz-10-000-try-mesiatsa-proverok-sobstve"
  },
  {
   "rubric": "Policy Radar",
@@ -68635,6 +68636,7 @@
   "date": "2026-12-23",
   "source": "feed:substack:unknown",
   "url": "https://daveshap.substack.com/p/there-is-no-fourth-sector",
-  "minutes": 5
+  "minutes": 5,
+  "slug": "chetvertoho-sektora-net-pochemu-yy-lomaet-pryvychnyi-stsenar"
  }
 ]
