@@ -12,6 +12,7 @@
  "https://aiadvances.org/why-llama-isnt-3x-faster-when-the-file-is-3x-smaller-d06ab77b797d",
  "https://aihubmix.medium.com/deepseek-v4-1-flash-1214-vs-1017-does-a-faster-agent-cost-less-d0d6758c03fa",
  "https://aihubmix.medium.com/half-the-price-per-token-not-always-half-the-bill-gpt-6-1-terra-vs-gpt-5-6-terra-bd06b667d667",
+ "https://aijourn.com/the-real-cost-of-running-ai-tools-for-a-small-team/",
  "https://alexander-lukashov.medium.com/where-should-an-ai-agents-memory-live-4e0231610c65",
  "https://alexandra272003.medium.com/vectors-embeddings-know-similar-graphs-know-connected-df1b2d4bae3a",
  "https://allan-fenelon.medium.com/one-prompt-to-replace-n8n-how-claude-code-migrated-my-130-node-workflow-to-python-3082db4b82a2",
@@ -188,6 +189,7 @@
  "https://habr.com/ru/companies/tbank/articles/1114050/",
  "https://habr.com/ru/companies/timeweb/articles/1103368/",
  "https://habr.com/ru/companies/yadro/articles/1120852/",
+ "https://habr.com/ru/specials/1123992/",
  "https://halkwindsofficial.medium.com/your-ai-agent-passed-the-demo-here-is-what-it-has-to-pass-next-b74c62781bc2",
  "https://homie-mac.vercel.app/fast",
  "https://huggingface.co/blog/agentic-evals",
@@ -741,6 +743,7 @@
  "https://medium.com/who-owns-the-call/the-handoff-part-4-good-manners-missing-locks-44969ab27d6f",
  "https://medium.com/write-a-catalyst/the-one-habit-that-quietly-improved-my-focus-mood-and-money-2f255bbdaccc",
  "https://meetcyber.net/the-security-claim-behind-six-million-lines-of-proof-5307afe5da83",
+ "https://mel.fm/novosti/7204316-gumanitarii-mogut-okazatsya-vostrebovanneye-programmistov-na-fone-razvitiya-ii",
  "https://mezha.net/ua/news/mezha-2624c6e9ea15a0f28b12a21a_shi_vitisnyaie_pochatkovi/",
  "https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/",
  "https://mitgenerationai.substack.com/p/how-is-this-time-different",
@@ -856,6 +859,7 @@
  "https://tproger.ru/blogs/kak-ya-perestal-otnositsya-k-ii-kak-k-cheloveku-opyt-solo-razrabo",
  "https://tproger.ru/news/anthropic-dve-nedeli-lomala-claude-docs-silami-claude-code-pered",
  "https://tproger.ru/news/fabric-nawla-priznaki-skrytogo-ii-v-48-tehnicheskih-intervyu-na",
+ "https://tproger.ru/news/sozdatel-claude-code-perevyol-95-raboty-v-projects-i-pochti-bros",
  "https://tugbabrgl.medium.com/i%CC%87ki-yapay-zekay%C4%B1-konu%C5%9Fturdum-biri-kand%C4%B1rmaya-%C3%A7al%C4%B1%C5%9Ft%C4%B1-di%C4%9Feri-yakalamaya-288fbacd4760",
  "https://useaitowrite.substack.com/p/seriously-stop-telling-chatgpt-to",
  "https://uxdesign.cc/the-taste-paradox-why-the-skill-everyone-says-matters-is-the-one-weve-stopped-building-32d1523f1f95",
@@ -912,5 +916,6 @@
  "https://yougov.com/reports/55929-challenge-to-ai-simulators",
  "https://zeeshan-amjad.medium.com/mutation-testing-for-ai-generated-code-a-test-that-cannot-fail-proves-nothing-f6c3a9443b35",
  "https://zettelkasten.de/posts/graphviz-complex-models-bottom-up/",
+ "https://zn.ua/ukr/TECHNOLOGIES/matematiki-sumnivajutsja-shcho-openai-ta-anthropic-sami-rozumijut-dokazi-svojikh-shi.html",
  "https://zn.ua/ukr/TECHNOLOGIES/the-economist-jakim-bude-zhittja-ljudej-jakshcho-shi-zabere-vsju-robotu.html"
 ]

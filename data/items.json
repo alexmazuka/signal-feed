@@ -68713,7 +68713,8 @@
   "date": "2026-12-24",
   "source": "src:tproger.ru",
   "url": "https://tproger.ru/news/sozdatel-claude-code-perevyol-95-raboty-v-projects-i-pochti-bros",
-  "minutes": 6
+  "minutes": 6,
+  "slug": "kak-sozdatel-claude-code-rabotaet-s-ahentom-oblako-auto-mode"
  },
  {
   "rubric": "Toolbox",
@@ -68789,7 +68790,8 @@
   "date": "2026-12-24",
   "source": "discover: ссылаются 6 источников",
   "url": "https://aijourn.com/the-real-cost-of-running-ai-tools-for-a-small-team/",
-  "minutes": 7
+  "minutes": 7,
+  "slug": "podpyska-lysh-10-tseny-yy-ynstrumentov-hde-malaia-komanda-na"
  },
  {
   "rubric": "Research Digest",
@@ -68861,7 +68863,8 @@
   "date": "2026-12-24",
   "source": "ZN.ua",
   "url": "https://zn.ua/ukr/TECHNOLOGIES/matematiki-sumnivajutsja-shcho-openai-ta-anthropic-sami-rozumijut-dokazi-svojikh-shi.html",
-  "minutes": 7
+  "minutes": 7,
+  "slug": "dovedennia-bez-poiasnen-matematyky-vymahaiut-vid-openai-ta-a"
  },
  {
   "rubric": "Research Digest",
@@ -68935,7 +68938,8 @@
   "date": "2026-12-24",
   "source": "источник Signal Feed",
   "url": "https://habr.com/ru/specials/1123992/",
-  "minutes": 10
+  "minutes": 10,
+  "slug": "yy-ahent-kak-kolleha-chto-rossyiane-hotovy-delehyrovat-hde-s"
  },
  {
   "rubric": "Research Digest",
@@ -69011,6 +69015,7 @@
   "date": "2026-12-24",
   "source": "discover: ссылаются 4 источников",
   "url": "https://mel.fm/novosti/7204316-gumanitarii-mogut-okazatsya-vostrebovanneye-programmistov-na-fone-razvitiya-ii",
-  "minutes": 6
+  "minutes": 6,
+  "slug": "yy-bet-po-vkhodu-v-professyiu-kompiuternye-spetsyalnosty-ter"
  }
 ]
