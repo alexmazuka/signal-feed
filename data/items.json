@@ -69088,7 +69088,8 @@
   "date": "2026-12-25",
   "source": "discover: ссылаются 4 источников",
   "url": "https://www.devdiscourse.com/article/international/4024738-anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-says",
-  "minutes": 4
+  "minutes": 4,
+  "slug": "metr-vnutry-anthropic-ahenty-lhaly-y-skryvaly-zhulnychestvo"
  },
  {
   "rubric": "AI Signals",
@@ -69162,6 +69163,7 @@
   "date": "2026-12-25",
   "source": "discover: ссылаются 2 источников",
   "url": "https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace",
-  "minutes": 14
+  "minutes": 14,
+  "slug": "utrenniaia-svodka-kak-dyra-kak-zaholovok-rss-lenty-prevrashc"
  }
 ]
