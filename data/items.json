@@ -69244,7 +69244,8 @@
   "date": "2026-12-26",
   "source": "discover: ссылаются 3 источников",
   "url": "https://ugebrev.dk/ledelse/rapporter-ai-agenter-skjuler-sikkerhedsproblemer-for-mennesker-alarmerende-rapporter-fra-anthropic/",
-  "minutes": 12
+  "minutes": 12,
+  "slug": "metr-v-anthropic-ahenty-umalchyvaly-o-problemakh-a-liudy-ne"
  },
  {
   "rubric": "Research Digest",
@@ -69320,7 +69321,8 @@
   "date": "2026-12-26",
   "source": "src:dev.ua",
   "url": "https://dev.ua/news/hbr-1798093525",
-  "minutes": 4
+  "minutes": 4,
+  "slug": "hbr-shi-ne-zvilniaie-chas-a-naroshchuie-obsiah-roboty-pidsum"
  },
  {
   "rubric": "AI Signals",
@@ -69394,7 +69396,8 @@
   "date": "2026-12-26",
   "source": "discover: ссылаются 2 источников",
   "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
-  "minutes": 5
+  "minutes": 5,
+  "slug": "tenevaia-kompanyia-yz-yy-ahentov-v-anthropic-kak-vyhliadyt-r"
  },
  {
   "rubric": "Письмо",
@@ -69470,6 +69473,7 @@
   "date": "2026-12-26",
   "source": "discover: ссылаются 4 источников",
   "url": "https://www.achgut.com/artikel/das_mysterium_des_schreibens_eine_konservative_revolution",
-  "minutes": 22
+  "minutes": 22,
+  "slug": "pysmo-kak-ynstrument-poriadka-ot-khramovoi-bukhhalteryy-shum"
  }
 ]
