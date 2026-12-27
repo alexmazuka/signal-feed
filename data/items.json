@@ -69549,7 +69549,8 @@
   "date": "2026-12-27",
   "source": "источник Signal Feed",
   "url": "https://habr.com/ru/articles/1125534/",
-  "minutes": 13
+  "minutes": 13,
+  "slug": "mcp-v-prode-audyt-6-894-myrovykh-y-30-rossyiskykh-publychnyk"
  },
  {
   "rubric": "AI Signals",
@@ -69623,7 +69624,8 @@
   "date": "2026-12-27",
   "source": "источник Signal Feed",
   "url": "https://habr.com/ru/companies/otus/articles/1124514/",
-  "minutes": 15
+  "minutes": 15,
+  "slug": "yy-uskoryl-napysanye-koda-no-razohnal-entropyiu-pochemu-kont"
  },
  {
   "rubric": "Model Watch",
@@ -69699,6 +69701,7 @@
   "date": "2026-12-27",
   "source": "источник Signal Feed",
   "url": "https://habr.com/ru/articles/1125472/",
-  "minutes": 7
+  "minutes": 7,
+  "slug": "15-neirosetei-sostavyly-protokol-odnoi-54-mynutnoi-planerky"
  }
 ]
