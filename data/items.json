@@ -69928,7 +69928,8 @@
   "date": "2026-12-31",
   "source": "src:tproger.ru",
   "url": "https://tproger.ru/articles/pochemu-broadcast-rassylka-lomaet-monitoring-obyavlenij-proektir",
-  "minutes": 4
+  "minutes": 4,
+  "slug": "adresnaia-ochered-vmesto-rassylky-kak-monytorynh-obiavlenyi"
  },
  {
   "rubric": "Policy Radar",
@@ -70002,6 +70003,7 @@
   "date": "2026-12-31",
   "source": "discover: ссылаются 2 источников",
   "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
-  "minutes": 12
+  "minutes": 12,
+  "slug": "nykto-ne-prosyl-takoho-yy-budushcheho-pochemu-laboratoryy-po"
  }
 ]
